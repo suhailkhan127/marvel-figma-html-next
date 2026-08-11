@@ -499,6 +499,50 @@ p {
   display: none;
   white-space: nowrap;
 } /* mobile CALL US pill */
+/* Book a Consultation dropdown */
+.book-cta {
+  position: relative;
+}
+.book-cta .chev {
+  transition: transform 0.2s;
+}
+.book-cta:hover .chev {
+  transform: rotate(180deg);
+}
+.book-cta__sub {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  min-width: 268px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.12);
+  padding: 10px 0;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: all 0.22s ease;
+  z-index: 60;
+}
+.book-cta__sub a {
+  display: block;
+  padding: 12px 24px;
+  font-size: 15px;
+  line-height: 1.35;
+  color: #333333;
+  white-space: nowrap;
+  transition: 0.2s;
+}
+.book-cta__sub a:hover {
+  color: #C2866D;
+  background: #FBEAE1;
+}
+.book-cta:hover .book-cta__sub {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
 /* hamburger */
 .burger {
   display: none;
@@ -545,6 +589,19 @@ p {
   .burger {
     display: flex;
     width: 30px;
+  }
+  /* burger -> X when the mobile menu is open */
+  body.nav-lock .burger span {
+    transform-origin: center;
+  }
+  body.nav-lock .burger span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+  body.nav-lock .burger span:nth-child(2) {
+    opacity: 0;
+  }
+  body.nav-lock .burger span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
   }
   .header__cta {
     display: none;
@@ -693,18 +750,23 @@ body.nav-lock {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 15px 24px;
+  padding: 16px 28px;
   font-family: "Quicksand", sans-serif;
   font-weight: 700;
   font-size: 15px;
   text-transform: uppercase;
   letter-spacing: 0.4px;
-  color: #fff;
-  background: linear-gradient(180deg, #E7A98C 0%, #DB9375 100%);
-  border-radius: 20px;
+  color: #C2866D;
+  background: transparent;
+  border: 1px solid #C2866D;
+  border-radius: 40px;
   cursor: pointer;
   transition: 0.25s;
   white-space: nowrap;
+}
+.locpick__toggle:hover {
+  color: #fff;
+  background: #C2866D;
 }
 .locpick__toggle .chev {
   width: 14px;
@@ -713,7 +775,10 @@ body.nav-lock {
 }
 
 .locpick.open .locpick__toggle {
-  border-radius: 20px 28px 0 0;
+  color: #fff;
+  background: linear-gradient(180deg, #E7A98C 0%, #DB9375 100%);
+  border-color: transparent;
+  border-radius: 20px 20px 0 0;
 }
 
 .locpick.open .locpick__toggle .chev {
@@ -1205,6 +1270,14 @@ body.nav-lock {
   margin-bottom: 30px;
 }
 
+.split .split__body {
+  padding: 0px 80px;
+}
+
+.split.bgcolor {
+  background: #FEF3EF;
+}
+
 @media (max-width: 768px) {
   .split {
     grid-template-columns: 1fr;
@@ -1212,6 +1285,9 @@ body.nav-lock {
   }
   .split--rev {
     direction: ltr;
+  }
+  .split .split__body {
+    padding: 0px 20px;
   }
 }
 .sbs_bg_img {
@@ -1900,6 +1976,7 @@ body.nav-lock {
   font-size: 30px;
   font-weight: 400;
   margin-bottom: 4px;
+  color: #fff;
 }
 
 .doccard__body .role {
@@ -3611,3 +3688,5 @@ body.modal-lock {
 .follow__grid .slick-slide img {
   margin: 0;
 }
+
+/*# sourceMappingURL=styles.css.map */

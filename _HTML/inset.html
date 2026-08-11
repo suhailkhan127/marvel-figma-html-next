@@ -55,8 +55,15 @@
             </ul>
         </nav>
         <div class="header__actions">
-            <a href="booking.html" class="btn btn-grad header__cta">Book a Consultation
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+            <div class="book-cta">
+                <a href="booking.html" class="btn btn-grad header__cta">Book a Consultation
+                    <svg class="chev" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                </a>
+                <div class="book-cta__sub">
+                    <a href="booking.html">Request an orthodontics consultation</a>
+                    <a href="booking.html">Complimentary Invisalign&reg; Assessment</a>
+                </div>
+            </div>
             <a href="tel:0291221900" class="btn btn-grad header__call">Call Us
                 <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
             <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
@@ -126,7 +133,7 @@
 
 <!-- ===== VIDEO ===== -->
 <section class="videoband">
-    <div class="container">
+    <div class="container-lg">
         <div class="videoband__inner" style="background-image:url('images/video-img.jpg')">
             <a href="#" class="videoplay">
                 <span class="videoplay__btn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
@@ -165,18 +172,17 @@
 </section>
 
 <!-- ===== HOW TO LOOK AFTER ===== -->
-<section class="section" style="background:#FEF3EF">
-    <div class="container">
-        <div class="split">
-            <div class="split__media"><img src="images/sbs-4.jpg" alt="Caring for Invisalign"></div>
-            <div class="split__body">
-                <h2 class="sec-head">How to look<br><b>after your Invisalign</b></h2>
-                <p>To experience the best results, you will need to wear your aligners for most of each day of treatment.</p>
-                <p>Every morning, we advise that you take them out and thoroughly clean both your teeth and aligners.</p>
-                <p>You need to remove your aligners throughout the day to eat. Just be sure to wash them out with water before putting them back in again. When possible, brush your teeth or wash your mouth out with water before putting your aligners back on.</p>
-            </div>
+<section class="container-lg section" >
+    <div class="split bgcolor">
+        <div class="split__media"><img src="images/sbs-4.jpg" alt="Caring for Invisalign"></div>
+        <div class="split__body">
+            <h2 class="sec-head">How to look<br><b>after your Invisalign</b></h2>
+            <p>To experience the best results, you will need to wear your aligners for most of each day of treatment.</p>
+            <p>Every morning, we advise that you take them out and thoroughly clean both your teeth and aligners.</p>
+            <p>You need to remove your aligners throughout the day to eat. Just be sure to wash them out with water before putting them back in again. When possible, brush your teeth or wash your mouth out with water before putting your aligners back on.</p>
         </div>
     </div>
+
 </section>
 
 <!-- ===== TREATMENTS (reused) ===== -->
@@ -202,17 +208,57 @@
     </div>
 </section>
 
-<!-- ===== MARVELLOUS SMILES (reused) ===== -->
-<section class="smiles section" id="smiles">
+<!-- ===== MARVELLOUS SMILES (reused) ===== --> 
+<section class="smiles section container-lg" id="smiles">
     <div class="container">
         <div class="smiles__head">
             <h2 class="sec-head">Marvellous <b>Smiles</b></h2>
             <p class="lead">Libero tempor justo luctus et amet est vulputate massa euismod. Aliquet facilisis at venenatis nam. Est purus pulvinar non et non sit. Vel pharetra nibh imperdiet risus viverra.</p>
         </div>
         <div class="smiles__grid">
-            <div class="bacard"><div class="bacard__media"><img class="bacard__before" src="images/before.jpg" alt="Before"><img class="bacard__after" src="images/after.jpg" alt="After"><span class="bacard__divider"></span><span class="bacard__handle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 7l-4 5 4 5M13 7l4 5-4 5"/></svg></span><span class="bacard__tag bacard__tag--b">Before</span><span class="bacard__tag bacard__tag--a">After</span></div><div class="bacard__meta"><div><span>Treatment</span><strong>Spark Aligners</strong></div><div><span>Duration</span><strong>12 Months</strong></div></div></div>
-            <div class="bacard"><div class="bacard__media"><img class="bacard__before" src="images/before.jpg" alt="Before"><img class="bacard__after" src="images/after.jpg" alt="After"><span class="bacard__divider"></span><span class="bacard__handle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 7l-4 5 4 5M13 7l4 5-4 5"/></svg></span><span class="bacard__tag bacard__tag--b">Before</span><span class="bacard__tag bacard__tag--a">After</span></div><div class="bacard__meta"><div><span>Treatment</span><strong>Children Orthodontics</strong></div><div><span>Duration</span><strong>24 Months</strong></div></div></div>
-            <div class="bacard"><div class="bacard__media"><img class="bacard__before" src="images/before.jpg" alt="Before"><img class="bacard__after" src="images/after.jpg" alt="After"><span class="bacard__divider"></span><span class="bacard__handle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 7l-4 5 4 5M13 7l4 5-4 5"/></svg></span><span class="bacard__tag bacard__tag--b">Before</span><span class="bacard__tag bacard__tag--a">After</span></div><div class="bacard__meta"><div><span>Treatment</span><strong>Invisalign</strong></div><div><span>Duration</span><strong>24 Months</strong></div></div></div>
+            <!-- card -->
+            <div class="bacard">
+                <div class="bacard__media">
+                    <img class="bacard__before" src="images/before.jpg" alt="Before">
+                    <img class="bacard__after" src="images/after.jpg" alt="After">
+                    <span class="bacard__divider"></span>
+                    <span class="bacard__handle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 7l-4 5 4 5M13 7l4 5-4 5"/></svg></span>
+                    <span class="bacard__tag bacard__tag--b">Before</span>
+                    <span class="bacard__tag bacard__tag--a">After</span>
+                </div>
+                <div class="bacard__meta">
+                    <div><span>Treatment</span><strong>Spark Aligners</strong></div>
+                    <div><span>Duration</span><strong>12 Months</strong></div>
+                </div>
+            </div>
+            <div class="bacard">
+                <div class="bacard__media">
+                    <img class="bacard__before" src="images/before.jpg" alt="Before">
+                    <img class="bacard__after" src="images/after.jpg" alt="After">
+                    <span class="bacard__divider"></span>
+                    <span class="bacard__handle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 7l-4 5 4 5M13 7l4 5-4 5"/></svg></span>
+                    <span class="bacard__tag bacard__tag--b">Before</span>
+                    <span class="bacard__tag bacard__tag--a">After</span>
+                </div>
+                <div class="bacard__meta">
+                    <div><span>Treatment</span><strong>Children Orthodontics</strong></div>
+                    <div><span>Duration</span><strong>24 Months</strong></div>
+                </div>
+            </div>
+            <div class="bacard">
+                <div class="bacard__media">
+                    <img class="bacard__before" src="images/before.jpg" alt="Before">
+                    <img class="bacard__after" src="images/after.jpg" alt="After">
+                    <span class="bacard__divider"></span>
+                    <span class="bacard__handle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 7l-4 5 4 5M13 7l4 5-4 5"/></svg></span>
+                    <span class="bacard__tag bacard__tag--b">Before</span>
+                    <span class="bacard__tag bacard__tag--a">After</span>
+                </div>
+                <div class="bacard__meta">
+                    <div><span>Treatment</span><strong>Invisalign</strong></div>
+                    <div><span>Duration</span><strong>24 Months</strong></div>
+                </div>
+            </div>
         </div>
         <div class="smiles__foot">
             <a href="#" class="btn btn-outline">Discover More</a>
@@ -256,19 +302,6 @@
     </div>
 </section>
 
-<!-- ===== MEET THE DOCTORS (reused) ===== -->
-<section class="docs section" id="docs">
-    <div class="container">
-        <div class="docs__head">
-            <h2 class="sec-head">Meet <b>the Doctors</b></h2>
-            <p class="lead">Urna urna varius lorem sit tincidunt feugiat quisque viverra. Facilisis tortor pulvinar accumsan nunc enim. Massa nibh turpis id duis neque. A tristique libero habitasse nulla viverra. Lectus venenatis.</p>
-        </div>
-        <div class="docs__grid">
-            <div class="doccard"><div class="doccard__body"><h3>Dr. Jessica Li</h3><div class="role">Orthodontist</div><p>Ever since Jessica had braces as a child and saw first-hand the impact and transformation it had on others, she set her eyes on becoming an orthodontist so she too can make a positive change for others.</p><a href="#" class="btn btn-outline-white">Discover More</a></div><div class="doccard__photo"><img src="images/dr-1.png" alt="Dr. Jessica Li"></div></div>
-            <div class="doccard"><div class="doccard__body"><h3>Dr. Jessica Li</h3><div class="role">Orthodontist</div><p>Ever since Jessica had braces as a child and saw first-hand the impact and transformation it had on others, she set her eyes on becoming an orthodontist so she too can make a positive change for others.</p><a href="#" class="btn btn-outline-white">Discover More</a></div><div class="doccard__photo"><img src="images/dr-2.png" alt="Dr. Jessica Li"></div></div>
-        </div>
-    </div>
-</section>
 
 <!-- ===== TEAM (3-card) ===== -->
 <section class="team">
@@ -293,29 +326,47 @@
 </section>
 
 <!-- ===== COSTS (reused, inset panel: wider container + light bg) ===== -->
-<section class="section costs--panel">
-    <div class="container-lg">
-        <div class="costs__grid">
-            <div class="costs__media"><img src="images/sbs-5.png" alt=""></div>
-            <div class="costs__body">
-                <div class="eyebrow">Costs</div>
-                <h2 class="sec-head">Eget Porttitor Et Sodales <b>Lectus Ipsum</b></h2>
-                <p>Imperdiet arcu elit ornare diam et. Ipsum egestas cras pellentesque nullam tincidunt elementum.</p>
-                <div class="costs__feats">
-                    <div class="cfeat"><img src="images/icons/cost-icon-1.svg" alt=""><p>Discounts For <b>Upfront Payments</b></p></div>
-                    <div class="cfeat"><img src="images/icons/cost-icon-2.svg" alt=""><p>Family <b>Discounts</b></p></div>
-                    <div class="cfeat"><img src="images/icons/cost-icon-3.svg" alt=""><p>Flexible Interest-Free <b>Payment Options</b></p></div>
-                    <div class="cfeat"><img src="images/icons/cost-icon-4.svg" alt=""><p>Affordable <b>Monthly Payment</b></p></div>
+<div class="section">
+    <section class="sbs_costs container-lg " style="background-image: url(images/bg-costs.jpg);">
+        <div class="flex cnt">
+            <div class="img">
+                <img data-src="images/sbs-5.png" alt="" src="images/sbs-5.png">
+            </div>
+            <div class="txt-wrap">
+                <div class="txt">
+                    <h3>Costs</h3>
+                    <h2>Payment options</h2>
+                    <p>At The Marvel Orthodontic Clinic, we offer the following payment options:</p>
+    
+                    <div class="icon_bar row">
+                        <div class="col-6">
+                            <div class="cost"><img src="images/icons/cost-icon-1.svg" alt="" title=""></div>
+                            <p>Discounts for <strong>upcoming payments </strong></p>
+                        </div>
+                        <div class="col-6">
+                            <div class="cost"><img src="images/icons/cost-icon-2.svg" alt="" title=""></div>
+                            <p>Family <strong>discounts</strong></p>
+                        </div>
+                        <div class="col-6">
+                            <div class="cost"><img src="images/icons/cost-icon-3.svg" alt="" title=""></div>
+                            <p>Flexible interest-free <strong>payment options</strong></p>
+                        </div>
+                        <div class="col-6">
+                            <div class="cost"><img src="images/icons/cost-icon-4.svg" alt="" title=""></div>
+                            <p>affordable <strong>monthly payment</strong></p>
+                        </div>
+                    </div>
+    
+                    <a href="costs.html" class="btn btn-outline">DISCOVER MORE</a>
                 </div>
-                <a href="costs.html" class="btn btn-outline">Discover More</a>
             </div>
         </div>
-    </div>
-</section>
+    </section>
+</div>
 
 <!-- ===== BLOG ===== -->
-<section class="blog">
-    <div class="container-lg">
+<section class="blog container-lg">
+    <div class="">
         <div class="blog__card">
         <div class="blog__head">
             <h2 class="sec-head"><b>Blog</b></h2>
@@ -346,24 +397,75 @@
     </div>
 </section>
 
-<!-- ===== CTA (reused + privacy note) ===== -->
-<section class="cta section">
-    <div class="container">
-        <div class="cta__grid">
-            <div class="cta__media"><img src="images/sbs-6.png" alt=""></div>
-            <div class="cta__body">
-                <div class="eyebrow">Book a Consultation</div>
-                <h2 class="sec-head">At Suscipit Sagittis <b>Rhoncus Faucibus Commodo Volutpat</b></h2>
-                <p>You don't have to with Invisalign! Here at Marvel Orthodontics, we are pleased to offer you a clear alternative to braces. Our specialists have helped many happy clients straighten their teeth.</p>
-                <a href="booking.html" class="btn btn-grad">Book a Consultation</a>
-                <p class="cta__note">For further information about how we use your data, please see our <a href="#">privacy policy</a>.</p>
+<!-- ===== sbs_form (CTA) ===== -->
+<div class="container-lg section">
+    <section class="sbs_form" style="background-image: url(images/bg-form.jpg);">
+        <div class="flex cnt">
+            <div class="img">
+                <img data-src="images/sbs-6.png" alt="" src="images/sbs-6.png">
+            </div>
+            <div class="txt-wrap">
+                <div class="txt">
+                    <h3>BOOK A CONSULTATION</h3>
+                    <h2>At Suscipit Sagittis <b>Rhoncus Faucibus Commodo Volutpat</b></h2>
+                    <p>You don't have to with Invisalign! Here at Marvel Orthodontics, we are pleased to offer you a clear alternative to braces. Our specialists have helped many happy clients straighten their teeth.</p>
+                    <a href="booking.html" class="btn btn-two">BOOK A CONSULTATION</a>
+                </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
+</div>
+
+<!-- ===== sbs_form (CTA) ===== -->
+<div class="container-lg section">
+    <section class="sbs_form" style="background-image: url(images/bg-form.jpg);">
+        <div class="flex cnt">
+            <div class="img">
+                <img data-src="images/sbs-6.png" alt="" src="images/sbs-6.png">
+            </div>
+            <div class="txt-wrap">
+                <div class="txt">
+                    <h2>Book A Consultation</h2>
+                    <p>You don't have to with Invisalign! Here at Marvel Orthodontics,</p>
+                </div>
+                <form method="post" class="ajax_form rform" novalidate="novalidate">
+                            <!-- Custom fields -->
+                            <input type="hidden" name="custom14" value="" id="fPages_2">
+                            <input type="hidden" name="custom15" value="" id="fContent_2">
+                            <input type="hidden" name="custom16" value="" id="fSource_2">
+                            <input type="hidden" name="custom17" value="" id="fMedium_2">
+                            <input type="hidden" name="custom18" value="" id="fTerm_2">
+                            <input type="hidden" name="custom19" value="" id="fCampaign_2">
+                            <input type="hidden" name="custom20" value="" id="fClientId_2">
+                            <!-- Custom fields -->
+                            <div class="rform__grid">
+                                <input type="text" name="firstname" class="validate[required] rform__full" placeholder="First Name" title="Please enter first name" required="">
+                                <input type="text" name="lastname" class="validate[required] rform__full" placeholder="Last Name" title="Please enter last name" required="">
+                                <input type="email" name="email" class="validate[required,custom[email]] rform__full" placeholder="E-mail" title="Please enter a valid email address" required="">
+                                <input type="tel" name="phone" class="validate[required,maxSize[20]] phone rform__full" inputmode="numeric" maxlength="20" placeholder="Phone Number" title="Please enter a valid phone number" required="">
+                                <div class="rform__q rform__full">
+                                    <p>Preferred Location</p>
+                                    <div class="rform__radios">
+                                        <label class="opt"><input id="location-1" name="location" type="radio"><span>Gordon</span></label>
+                                        <label class="opt"><input id="location-2" name="location" type="radio"><span>Hurstville</span></label>
+                                    </div>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-two">BOOK A CONSULTATION</button>
+                            <p class="privacy">For further information about how we use your data, please see our <a title="Privacy policy" href="/privacy-policy/" target="_blank">privacy policy</a>. </p>
+                       
+                            <input type="hidden" name="thanks" value="/free-consultation-thank-you/" class="thanks">
+                            <div class="progress">
+                                <div class="progress-bar-value"></div>
+                            </div>
+                        </form>
+            </div>
+        </div>
+    </section>
+</div>
 
 <!-- ===== FOLLOW US (reused) ===== -->
-<section class="follow section">
+<section class="follow">
     <div class="container">
         <div class="follow__head">
             <h2 class="sec-head">Follow <b>Us</b></h2>
@@ -383,20 +485,25 @@
     </div>
 </section>
 
-<!-- ===== VISIT US + MAP (reused) ===== -->
+<!-- ===== VISIT US + MAP ===== -->
 <section class="visit section">
-    <div class="container">
+    <div class="container-lg">
         <div class="visit__wrap">
             <div class="visit__info">
                 <h2 class="sec-head">Visit <b>Us!</b></h2>
                 <p>Choose the location nearest you from the drop-down list below.</p>
+
                 <div class="locpick" id="locpick">
-                    <button class="locpick__toggle" id="locToggle"><span>Select a Location</span><svg class="chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+                    <button class="locpick__toggle" id="locToggle">
+                        <span>Select a Location</span>
+                        <svg class="chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
                     <ul class="locpick__menu">
                         <li><button type="button" data-loc="gordon" data-map="https://www.google.com/maps?q=774+Pacific+Hwy+Gordon+NSW+2072&output=embed">Gordon</button></li>
                         <li><button type="button" data-loc="hurtsville" data-map="https://www.google.com/maps?q=Hurstville+NSW+2220&output=embed">Hurtsville</button></li>
                     </ul>
                 </div>
+
                 <div class="visit__detail" data-loc-detail="gordon">
                     <h4>Marvel Orthodontics <b>Gordon</b></h4>
                     <ul>
@@ -444,6 +551,7 @@
         </div>
     </div>
 </footer>
+
 
 <script src="js/vendor/jquery.min.js"></script>
 <script src="js/vendor/slick.min.js"></script>

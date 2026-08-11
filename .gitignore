@@ -11,3 +11,19 @@ _HTML/_Screenshots/_crops/
 _HTML/_Screenshots/*.jpg
 _HTML/_Screenshots/*.jpeg
 _HTML/_Screenshots/*.png
+
+# live-site image dump (source for mapping into public/images; regenerable, ~31MB)
+# NOTE: leading slash anchors to repo root so it does NOT also ignore public/images
+# (Windows core.ignorecase would otherwise match IMAGES/ against public/images/).
+/IMAGES/
+
+# Next.js
+/.next/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Secrets
+.env
+.env*.local
+*.token

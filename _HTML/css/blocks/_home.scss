@@ -90,10 +90,19 @@
 .split__body .eyebrow { margin-bottom: 16px; }
 .split__body h2 { margin-bottom: 20px; }
 .split__body p { color: #6E6E6E; margin-bottom: 30px; }
+.split .split__body {
+    padding: 0px 80px;
+}
+.split.bgcolor{
+    background:#FEF3EF
+}
 
 @include sm {
     .split { grid-template-columns: 1fr; gap: 30px; }
     .split--rev { direction: ltr; }
+    .split .split__body {
+        padding: 0px 20px;
+    }
 }
 
 // sbs_bg_img
@@ -608,7 +617,7 @@
     min-height: 430px;
 }
 .doccard__body { padding: 46px 20px 46px 46px; color: $cf; align-self: center; }
-.doccard__body h3 { font-size: 30px; font-weight: 400; margin-bottom: 4px; }
+.doccard__body h3 { font-size: 30px; font-weight: 400; margin-bottom: 4px;     color: #fff;}
 .doccard__body .role { font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; opacity: 0.85; margin-bottom: 22px; }
 .doccard__body p { font-size: 15px; line-height: 1.55; margin-bottom: 28px; opacity: 0.95; }
 .doccard__photo { align-self: end; height: 100%; display: flex; align-items: flex-end; justify-content: center; }

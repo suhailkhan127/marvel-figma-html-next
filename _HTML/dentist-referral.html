@@ -55,8 +55,15 @@
             </ul>
         </nav>
         <div class="header__actions">
-            <a href="booking.html" class="btn btn-grad header__cta">Book a Consultation
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+            <div class="book-cta">
+                <a href="booking.html" class="btn btn-grad header__cta">Book a Consultation
+                    <svg class="chev" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                </a>
+                <div class="book-cta__sub">
+                    <a href="booking.html">Request an orthodontics consultation</a>
+                    <a href="booking.html">Complimentary Invisalign&reg; Assessment</a>
+                </div>
+            </div>
             <a href="tel:0291221900" class="btn btn-grad header__call">Call Us
                 <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
             <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
@@ -127,20 +134,24 @@
     </div>
 </section>
 
-<!-- ===== CTA ===== -->
-<section class="cta section">
-    <div class="container">
-        <div class="cta__grid">
-            <div class="cta__media"><img src="images/sbs-6.png" alt=""></div>
-            <div class="cta__body">
-                <div class="eyebrow">Book a Consultation</div>
-                <h2 class="sec-head">At Suscipit Sagittis <b>Rhoncus Faucibus Commodo Volutpat</b></h2>
-                <p>You don't have to with Invisalign! Here at Marvel Orthodontics, we are pleased to offer you a clear alternative to braces. Our specialists have helped many happy clients straighten their teeth.</p>
-                <a href="booking.html" class="btn btn-grad">Book a Consultation</a>
+<!-- ===== sbs_form (CTA) ===== -->
+<div class="container-lg section">
+    <section class="sbs_form" style="background-image: url(images/bg-form.jpg);">
+        <div class="flex cnt">
+            <div class="img">
+                <img data-src="images/sbs-6.png" alt="" src="images/sbs-6.png">
+            </div>
+            <div class="txt-wrap">
+                <div class="txt">
+                    <h3>BOOK A CONSULTATION</h3>
+                    <h2>At Suscipit Sagittis <b>Rhoncus Faucibus Commodo Volutpat</b></h2>
+                    <p>You don't have to with Invisalign! Here at Marvel Orthodontics, we are pleased to offer you a clear alternative to braces. Our specialists have helped many happy clients straighten their teeth.</p>
+                    <a href="booking.html" class="btn btn-two">BOOK A CONSULTATION</a>
+                </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
+</div>
 
 <!-- ===== FOOTER ===== -->
 <footer class="footer">

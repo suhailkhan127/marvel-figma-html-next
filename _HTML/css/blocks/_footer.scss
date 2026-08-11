@@ -29,17 +29,24 @@
 .locpick__toggle {
     width: 100%;
     display: flex; align-items: center; justify-content: space-between; gap: 12px;
-    padding: 15px 24px;
+    padding: 16px 28px;
     font-family: $f1; font-weight: 700; font-size: 15px; text-transform: uppercase; letter-spacing: 0.4px;
-    color: $cf;
-    background: linear-gradient(180deg, #E7A98C 0%, #DB9375 100%);
-    border-radius: 20px;
+    color: $c1;
+    background: transparent;
+    border: 1px solid $c1;
+    border-radius: 40px;
     cursor: pointer;
     transition: 0.25s;
     white-space: nowrap;
+    &:hover { color: $cf; background: $c1; }
     .chev { width: 14px; height: 14px; transition: transform 0.25s; }
 }
-.locpick.open .locpick__toggle { border-radius: 20px 28px 0 0; }
+.locpick.open .locpick__toggle {
+    color: $cf;
+    background: linear-gradient(180deg, #E7A98C 0%, #DB9375 100%);
+    border-color: transparent;
+    border-radius: 20px 20px 0 0;
+}
 .locpick.open .locpick__toggle .chev { transform: rotate(180deg); }
 .locpick__menu {
     position: absolute;
