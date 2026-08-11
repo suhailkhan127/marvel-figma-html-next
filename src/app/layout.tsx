@@ -80,7 +80,7 @@ export default function RootLayout({
         />
         {/* Slick carousel CSS, then the design stylesheet (served untouched from /public) */}
         <link rel="stylesheet" href="/css/vendor/slick.css" />
-        <link rel="stylesheet" href="/styles.css?v=1" />
+        <link rel="stylesheet" href="/styles.css?v=2" />
         {/* Nav tweaks, then design-conformance fixes — layered after styles.css */}
         <link rel="stylesheet" href="/nav.css?v=1" />
         <link rel="stylesheet" href="/design-fixes.css?v=1" />
