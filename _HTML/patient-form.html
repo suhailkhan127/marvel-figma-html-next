@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Form — Marvel Orthodontics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/vendor/slick.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ===== TOP BAR ===== -->
+<div class="topbar">
+    <div class="container">
+        <a href="dentist-referral.html" class="topbar__ref"><img src="images/icons/icon-dentist.svg" alt="">Dentist Referrals</a>
+        <div class="topbar__right">
+            <div class="topbar__phones"><a href="tel:0291221900"><img src="images/icons/icon-phone.svg" alt="">Gordon <b>(02) 9122 1900</b></a></div>
+            <div class="topbar__phones"><a href="tel:0295708804"><img src="images/icons/icon-phone.svg" alt="">Hurtsville <b>(02) 9570 8804</b></a></div>
+            <a href="#" class="topbar__lang"><img src="images/icons/icon-lang.svg" alt="">中文</a>
+        </div>
+    </div>
+</div>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+    <div class="container">
+        <a href="home.html" class="logo"><img src="images/logo.svg" alt="Marvel Orthodontics"></a>
+        <div class="nav-backdrop" data-close-nav></div>
+        <nav class="nav" id="nav">
+            <a href="#" class="nav-close" data-close-nav>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
+            </a>
+            <ul class="nav__list">
+                <li class="nav__item has-sub">
+                    <a href="#" class="nav__link">New Patients <svg class="chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+                    <div class="nav__sub"><a href="booking.html">Book a Consultation</a><a href="patient-form.html">Patient Form</a></div>
+                </li>
+                <li class="nav__item has-sub">
+                    <a href="#" class="nav__link">Treatments <svg class="chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+                    <div class="nav__sub"><a href="inset.html">Invisalign</a><a href="inset.html">Spark Aligners</a><a href="inset.html">Braces</a><a href="inset.html">Children Orthodontics</a></div>
+                </li>
+                <li class="nav__item"><a href="home.html#smiles" class="nav__link">Marvellous Smiles</a></li>
+                <li class="nav__item"><a href="costs.html" class="nav__link">Costs</a></li>
+                <li class="nav__item has-sub">
+                    <a href="#" class="nav__link">About Us <svg class="chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+                    <div class="nav__sub"><a href="meet-team.html">Meet the Team</a><a href="home.html#docs">Meet the Doctors</a></div>
+                </li>
+                <li class="nav__item has-sub">
+                    <a href="#" class="nav__link">Contact Us <svg class="chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+                    <div class="nav__sub"><a href="contact.html">Contact Us</a><a href="location.html">Our Locations</a></div>
+                </li>
+            </ul>
+        </nav>
+        <div class="header__actions">
+            <a href="booking.html" class="btn btn-grad header__cta">Book a Consultation
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+            <a href="tel:0291221900" class="btn btn-grad header__call">Call Us
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+            <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+        </div>
+    </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="inset-hero">
+    <div class="container">
+        <div class="inset-hero__grid">
+            <div class="inset-hero__body">
+                <h1>Patient Form</h1>
+                <p>Please complete the form below before your first visit. It helps us prepare for your appointment and get to know a little about your dental history and needs.</p>
+            </div>
+            <div class="inset-hero__media"><img src="images/cta-3.jpg" alt="Patient Form"></div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== PATIENT FORM ===== -->
+<section class="rform">
+    <div class="container">
+        <form action="#" method="post">
+            <div class="rform__group">
+                <div class="rform__legend">Patient Details</div>
+                <div class="rform__grid">
+                    <input type="text" name="given_name" placeholder="Given Name*" required>
+                    <input type="text" name="surname" placeholder="Surname">
+                    <div>
+                        <p style="margin-bottom:12px;color:#6E6E6E;">Date of Birth</p>
+                        <div class="rform__dob">
+                            <select name="dob_day"><option value="">Day</option></select>
+                            <select name="dob_month"><option value="">Month</option></select>
+                            <select name="dob_year"><option value="">Year</option></select>
+                        </div>
+                    </div>
+                    <input type="tel" name="mobile" placeholder="Mobile" style="align-self:end;">
+                    <input type="text" name="address" class="rform__full" placeholder="Adress">
+                    <input type="text" name="postcode" placeholder="Postcode">
+                    <input type="email" name="email" placeholder="E-Mail">
+                    <input type="text" name="occupation" placeholder="Occupation">
+                    <input type="text" name="general_dentist" placeholder="General Dentist">
+                    <input type="text" name="dental_practice" class="rform__full" placeholder="General Dental Practice">
+                </div>
+            </div>
+
+            <div class="rform__group">
+                <div class="rform__legend">Dental History</div>
+                <div class="rform__grid">
+                    <div class="rform__q">
+                        <p>Have you previously worn orthodontic appliances or had orthodontic treatment?</p>
+                        <div class="rform__radios"><label class="opt"><input type="radio" name="q1" checked><span>Yes</span></label><label class="opt"><input type="radio" name="q1"><span>No</span></label></div>
+                    </div>
+                    <div class="rform__q">
+                        <p>Have you ever had an accident involving teeth or jaw?*</p>
+                        <div class="rform__radios"><label class="opt"><input type="radio" name="q2" checked><span>Yes</span></label><label class="opt"><input type="radio" name="q2"><span>No</span></label></div>
+                    </div>
+                    <input type="text" name="q1_details" placeholder="If yes, please give details">
+                    <input type="text" name="q2_details" placeholder="If yes, please give details">
+                    <div class="rform__q">
+                        <p>Is there a possibility that you could be pregnant?*</p>
+                        <div class="rform__radios"><label class="opt"><input type="radio" name="q3" checked><span>Yes</span></label><label class="opt"><input type="radio" name="q3"><span>No</span></label></div>
+                    </div>
+                    <div class="rform__q">
+                        <p>I certify that the above medical history is accurate at this time. If there are future changes, I will inform the practice.</p>
+                        <div class="rform__radios"><label class="opt"><input type="radio" name="q4" checked><span>Yes</span></label><label class="opt"><input type="radio" name="q4"><span>No</span></label></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rform__group">
+                <div class="rform__legend">Practice Related</div>
+                <p style="color:#6E6E6E;margin-bottom:14px;">How did you hear about us?*</p>
+                <div class="rform__checks">
+                    <label class="opt"><input type="checkbox" name="hear" value="Dentist"><span>Dentist</span></label>
+                    <label class="opt"><input type="checkbox" name="hear" value="Google"><span>Google</span></label>
+                    <label class="opt"><input type="checkbox" name="hear" value="Family/friends"><span>Family/friends</span></label>
+                    <label class="opt"><input type="checkbox" name="hear" value="Facebook"><span>Facebook</span></label>
+                    <label class="opt"><input type="checkbox" name="hear" value="Social Media"><span>Social Media</span></label>
+                    <label class="opt"><input type="checkbox" name="hear" value="Ads"><span>Ads</span></label>
+                    <label class="opt"><input type="checkbox" name="hear" value="Others"><span>Others</span></label>
+                </div>
+                <div class="rform__grid" style="margin-bottom:26px;">
+                    <input type="text" name="hear_details" class="rform__full" placeholder="If yes, please give details">
+                </div>
+                <div class="rform__grid">
+                    <div class="rform__q">
+                        <p>Have any of your family members had treatment with us?</p>
+                        <div class="rform__radios"><label class="opt"><input type="radio" name="q5" checked><span>Yes</span></label><label class="opt"><input type="radio" name="q5"><span>No</span></label></div>
+                    </div>
+                    <div class="rform__q">
+                        <p>Do you have Private Health Insurance?</p>
+                        <div class="rform__radios"><label class="opt"><input type="radio" name="q6" checked><span>Yes</span></label><label class="opt"><input type="radio" name="q6"><span>No</span></label></div>
+                    </div>
+                    <input type="text" name="q5_details" placeholder="Parent/guardian name if under 18 years of age">
+                    <input type="text" name="q6_details" placeholder="If yes, please give details">
+                </div>
+            </div>
+
+            <div class="rform__submit">
+                <button type="submit" class="btn btn-outline">Submit</button>
+                <p class="rform__note">For further information about how we use your data, please see our <a href="#">privacy policy</a>.</p>
+            </div>
+        </form>
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer__grid">
+            <div class="footer__social">
+                <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+                <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 3h4a1 1 0 011 1v3h-3v2h3l-.5 3H15v7h-3v-7H9V9h3V6a3 3 0 013-3z"/></svg></a>
+                <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-3.2-.4-4.7a2.5 2.5 0 00-1.8-1.8C19.3 5 12 5 12 5s-7.3 0-8.8.5A2.5 2.5 0 001.4 7.3C1 8.8 1 12 1 12s0 3.2.4 4.7a2.5 2.5 0 001.8 1.8C4.7 19 12 19 12 19s7.3 0 8.8-.5a2.5 2.5 0 001.8-1.8C23 15.2 23 12 23 12zM9.8 15.3V8.7l6 3.3-6 3.3z"/></svg></a>
+            </div>
+            <a href="home.html" class="footer__logo"><img src="images/logo-tio.svg" alt="tio"></a>
+            <hr class="footer__divider">
+            <div class="footer__legal">
+                <a href="#">Privacy Policy</a><a href="#">Terms &amp; Conditions</a><a href="#">Cookies Policy</a>
+            </div>
+            <div class="footer__copy">
+                <span>© Copyright 2024</span><span class="footer__brand"> &nbsp;|&nbsp; Marvel Orthodontics &nbsp;|&nbsp; </span><span>All Rights Reserved</span>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="js/vendor/jquery.min.js"></script>
+<script src="js/vendor/slick.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

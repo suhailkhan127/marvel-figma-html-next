@@ -1,0 +1,24 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+/* ============ LOCATION detail (info left + map right) — reuses .visit--plain ============ */
+.loc-info h2 { color: $c1; font-weight: 400; font-size: 32px; letter-spacing: -0.64px; line-height: 1.2; margin-bottom: 22px; }
+.loc-info h2 b { display: block; font-weight: 700; }
+.loc-info > p { color: #6E6E6E; margin-bottom: 30px; max-width: 380px; }
+.loc-info ul { display: grid; gap: 22px; }
+.loc-info li { display: flex; align-items: flex-start; gap: 14px; font-size: 16px; color: $ct; line-height: 1.5; }
+.loc-info li img { width: 20px; height: 20px; margin-top: 3px; flex: none; }
+.loc-info li a:hover { color: $c1; }
+
+/* ============ HOW TO GET HERE ============ */
+.gethere { padding: 80px 0 90px; }
+.gethere__head { margin-bottom: 54px; }
+.gethere__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+.gh img { width: 58px; height: 58px; margin-bottom: 22px; }
+.gh h5 { color: $c1; font-size: 18px; font-weight: 700; margin-bottom: 16px; }
+.gh ul { display: grid; gap: 10px; }
+.gh li { position: relative; padding-left: 18px; color: #6E6E6E; font-size: 15px; line-height: 1.5; }
+.gh li::before { content: '•'; position: absolute; left: 0; color: $c1; }
+.gh p { color: #6E6E6E; font-size: 15px; line-height: 1.6; }
+@include md { .gethere__grid { grid-template-columns: 1fr 1fr; gap: 40px 30px; } }
+@include sm { .gethere { padding: 50px 0; } .gethere__grid { grid-template-columns: 1fr; } }

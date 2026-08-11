@@ -1,0 +1,4 @@
+import http from 'http'; import fs from 'fs'; import path from 'path'; import {fileURLToPath} from 'url';
+const root=path.dirname(fileURLToPath(import.meta.url)); const port=8091;
+const types={'.html':'text/html','.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png','.woff2':'font/woff2','.woff':'font/woff','.ttf':'font/ttf'};
+http.createServer((req,res)=>{let p=decodeURIComponent(req.url.split('?')[0]); if(p==='/')p='/home.html'; const fp=path.join(root,p); if(!fp.startsWith(root)||!fs.existsSync(fp)||fs.statSync(fp).isDirectory()){res.writeHead(404);return res.end('404');} res.writeHead(200,{'Content-Type':types[path.extname(fp).toLowerCase()]||'application/octet-stream'}); fs.createReadStream(fp).pipe(res);}).listen(port,()=>console.log('serving at '+port));

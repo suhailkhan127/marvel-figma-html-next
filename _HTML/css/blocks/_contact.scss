@@ -1,0 +1,49 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+/* ============ CONTACT — plain Visit variant (no tint card, wider) ============ */
+.visit--plain { padding-top: 60px; }
+.visit--plain .visit__wrap {
+    background: transparent;
+    border-radius: 0;
+    overflow: visible;
+    grid-template-columns: 1fr 1.08fr;
+    gap: 50px;
+    min-height: auto;
+}
+.visit--plain .visit__info { padding: 30px 30px 30px 0; }
+.visit--plain .visit__map { border-radius: 16px; overflow: hidden; min-height: 620px; }
+@include sm {
+    .visit--plain { padding-top: 20px; }
+    .visit--plain .visit__wrap { grid-template-columns: 1fr; gap: 24px; }
+    .visit--plain .visit__info { padding: 20px 0; }
+    .visit--plain .visit__map { min-height: 340px; }
+}
+
+/* ============ CONTACT — Book form panel (image left + form right) ============ */
+.contact-book { padding: 30px 0 90px; }
+.contact-book__panel {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    background: linear-gradient(180deg, #FEF7F3 0%, #FFFBFA 100%);
+    min-height: 640px;
+}
+.contact-book__media { position: absolute; inset: 0 50% 0 0; }
+.contact-book__media img { width: 100%; height: 100%; object-fit: cover; }
+.contact-book__form {
+    width: 50%;
+    margin-left: 50%;
+    padding: 70px 60px;
+    h2 { color: $c1; font-size: 40px; font-weight: 400; line-height: 1.1; letter-spacing: -0.8px; margin-bottom: 16px; }
+    > p { color: #6E6E6E; max-width: 420px; }
+}
+@include md {
+    .contact-book__form { padding: 50px 40px; h2 { font-size: 34px; } }
+}
+@include sm {
+    .contact-book { padding: 10px 0 50px; }
+    .contact-book__panel { min-height: 0; border-radius: 16px; }
+    .contact-book__media { position: static; inset: auto; width: 100%; height: 300px; }
+    .contact-book__form { width: 100%; margin-left: 0; padding: 40px 24px; }
+}

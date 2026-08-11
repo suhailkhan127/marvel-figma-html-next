@@ -1,0 +1,152 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+/* ---------- Visit Us + Map band ---------- */
+.visit .container { width: 100%; }
+.visit__wrap {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 560px;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #FEF3EF;
+}
+.visit__info {
+    padding: 100px 135px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    h2 { margin-bottom: 18px; }
+    p { margin-bottom: 28px; max-width: 360px; }
+}
+/* location dropdown */
+.locpick {
+    position: relative;
+    align-self: flex-start;
+    width: 250px;
+    z-index: 5;
+}
+.locpick__toggle {
+    width: 100%;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 15px 24px;
+    font-family: $f1; font-weight: 700; font-size: 15px; text-transform: uppercase; letter-spacing: 0.4px;
+    color: $cf;
+    background: linear-gradient(180deg, #E7A98C 0%, #DB9375 100%);
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.25s;
+    white-space: nowrap;
+    .chev { width: 14px; height: 14px; transition: transform 0.25s; }
+}
+.locpick.open .locpick__toggle { border-radius: 20px 28px 0 0; }
+.locpick.open .locpick__toggle .chev { transform: rotate(180deg); }
+.locpick__menu {
+    position: absolute;
+    top: 100%; left: 0; right: 0;
+    background: linear-gradient(180deg, #DB9375 0%, #D08965 100%);
+    border-radius: 0 0 20px 20px;
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.28s ease;
+    box-shadow: 0 20px 34px rgba(120, 80, 60, 0.18);
+}
+.locpick.open .locpick__menu { max-height: 200px; }
+.locpick__menu button {
+    display: block; width: 100%; text-align: left;
+    padding: 12px 24px;
+    font-family: $f1; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.6px;
+    color: rgba($cf, 0.92);
+    cursor: pointer;
+    transition: 0.2s;
+    &:hover { background: rgba($cf, 0.16); color: $cf; }
+}
+.visit__detail {
+    margin-top: 26px;
+    h4 { color: $c1; font-size: 18px; margin-bottom: 4px; font-weight: 400; }
+    h4 b { display: block; font-weight: 700; font-size: 20px; color: $c1; }
+    ul { margin-top: 18px; display: grid; gap: 16px; }
+    li { display: flex; align-items: flex-start; gap: 12px; font-size: 15px; }
+    img { width: 18px; height: 18px; margin-top: 2px; }
+}
+.visit__map { position: relative; min-height: 808px; overflow: hidden; }
+.visit__map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; filter: grayscale(0.35); }
+.visit__marker {
+    position: absolute;
+    top: 44%; left: 50%;
+    transform: translate(-50%, -100%);
+    width: 108px; height: auto;
+    pointer-events: none;
+    filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.20));
+}
+
+@include sm {
+    .visit__wrap { grid-template-columns: 1fr; }
+    .visit__info { padding: 44px 26px; }
+    .visit__map { min-height: 340px; }
+}
+
+/* ---------- Footer ---------- */
+.footer {
+    padding: 60px 0 40px;
+    background: $cf;
+}
+.footer__grid {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    column-gap: 20px;
+    grid-template-areas:
+        "logo   social"
+        "divider divider"
+        "copy   legal";
+}
+.footer__logo { grid-area: logo; }
+.footer__logo img { height: 46px; }
+
+.footer__social { grid-area: social; justify-self: end; display: flex; gap: 20px; }
+.footer__social a {
+    color: $c1;
+    display: inline-flex; align-items: center; justify-content: center;
+    transition: 0.25s;
+    &:hover { color: $c2; }
+    svg { width: 22px; height: 22px; }
+}
+
+.footer__divider {
+    grid-area: divider;
+    border: 0;
+    border-top: 1px solid #EADFD9;
+    width: 100%;
+    margin: 30px 0 26px;
+}
+
+.footer__copy {
+    grid-area: copy;
+    font-size: 14px; color: #8A8A8A; letter-spacing: 0.4px; text-transform: uppercase;
+}
+.footer__legal {
+    grid-area: legal; justify-self: end;
+    display: flex; gap: 18px; text-transform: uppercase;
+    font-size: 14px; color: #8A8A8A;
+    a:hover { color: $c1; }
+}
+
+@include sm {
+    .footer { padding: 40px 0 34px; }
+    .footer__grid {
+        align-items: end;
+        grid-template-areas:
+            "social social"
+            "divider divider"
+            "legal  legal"
+            "copy   logo";
+    }
+    .footer__social { justify-self: start; }
+    .footer__legal { justify-self: start; flex-direction: column; gap: 16px; margin-bottom: 34px; }
+    .footer__copy { align-self: end; line-height: 1.7; span { display: block; } }
+    .footer__copy span.footer__brand { display: none; }
+    .footer__logo { justify-self: end; align-self: end; }
+    .footer__logo img { height: 54px; }
+    .footer__divider { margin: 24px 0; }
+}

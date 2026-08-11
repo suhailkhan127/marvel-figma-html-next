@@ -1,0 +1,38 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+/* team grid page (reuses .team / .tmcard from _inset) — cards clickable */
+.team-page { padding: 20px 0 80px; }
+.team-page .team__grid { grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.team-page .tmcard { cursor: pointer; }
+@include md { .team-page .team__grid { grid-template-columns: 1fr 1fr; } }
+@include sm { .team-page .team__grid { grid-template-columns: 1fr; } }
+
+/* ============ TEAM BIO MODAL ============ */
+.tmodal { position: fixed; inset: 0; z-index: 100; display: none; }
+.tmodal.open { display: block; }
+body.modal-lock { overflow: hidden; }
+.tmodal__overlay { position: absolute; inset: 0; background: rgba(40, 25, 20, 0.45); }
+.tmodal__panel {
+    position: relative; z-index: 2;
+    width: min(1080px, 92vw);
+    margin: 5vh auto;
+    max-height: 90vh; overflow-y: auto;
+    background: linear-gradient(180deg, #FEF7F3 0%, #FFFBFA 100%);
+    border-radius: 16px;
+    padding: 60px;
+    display: grid; grid-template-columns: 0.85fr 1fr; gap: 50px; align-items: start;
+}
+.tmodal__close {
+    position: absolute; top: 26px; right: 26px; width: 30px; height: 30px; color: $c1; cursor: pointer;
+    svg { width: 100%; height: 100%; }
+}
+.tmodal__img img { width: 100%; border-radius: 16px; object-fit: cover; }
+.tmodal__body h3 { color: $c1; font-size: 34px; font-weight: 400; margin-bottom: 16px; }
+.tmodal__quals { color: #9a9a9a; margin-bottom: 26px; }
+.tmodal__body p { color: #555; line-height: 1.6; margin-bottom: 16px; }
+@include sm {
+    .tmodal__panel { grid-template-columns: 1fr; gap: 26px; padding: 40px 24px; margin: 3vh auto; width: 94vw; }
+    .tmodal__img img { max-height: 300px; }
+    .tmodal__body h3 { font-size: 28px; }
+}

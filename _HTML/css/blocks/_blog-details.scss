@@ -1,0 +1,17 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+/* ============ ARTICLE ============ */
+.article { padding: 60px 0 80px; }
+.article__wrap { max-width: 900px; margin: 0 auto; }
+.article__title { color: $c1; font-size: 44px; font-weight: 400; line-height: 1.25; letter-spacing: -0.8px; margin-bottom: 26px; }
+.article__lead { color: #6E6E6E; font-size: 18px; line-height: 1.6; margin-bottom: 42px; }
+.article__img { width: 100%; border-radius: 16px; margin-bottom: 42px; }
+.article__body p { color: #555; line-height: 1.75; margin-bottom: 24px; }
+.article__back { display: inline-flex; align-items: center; gap: 12px; margin-top: 20px; color: $c1; font-size: 14px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; svg { width: 20px; height: 20px; } }
+@include sm { .article { padding: 30px 0 50px; } .article__title { font-size: 32px; } }
+
+/* ============ RELATED POSTS ============ */
+.related { background: linear-gradient(180deg, #FBFBFB 0%, #F5F5F5 100%); padding: 80px 0; }
+.related__head { margin-bottom: 44px; }
+@include sm { .related { padding: 50px 0; } }

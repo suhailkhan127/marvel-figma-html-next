@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Location — Marvel Orthodontics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/vendor/slick.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ===== TOP BAR ===== -->
+<div class="topbar">
+    <div class="container">
+        <a href="dentist-referral.html" class="topbar__ref"><img src="images/icons/icon-dentist.svg" alt="">Dentist Referrals</a>
+        <div class="topbar__right">
+            <div class="topbar__phones"><a href="tel:0291221900"><img src="images/icons/icon-phone.svg" alt="">Gordon <b>(02) 9122 1900</b></a></div>
+            <div class="topbar__phones"><a href="tel:0295708804"><img src="images/icons/icon-phone.svg" alt="">Hurtsville <b>(02) 9570 8804</b></a></div>
+            <a href="#" class="topbar__lang"><img src="images/icons/icon-lang.svg" alt="">中文</a>
+        </div>
+    </div>
+</div>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+    <div class="container">
+        <a href="home.html" class="logo"><img src="images/logo.svg" alt="Marvel Orthodontics"></a>
+        <div class="nav-backdrop" data-close-nav></div>
+        <nav class="nav" id="nav">
+            <a href="#" class="nav-close" data-close-nav>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
+            </a>
+            <ul class="nav__list">
+                <li class="nav__item has-sub">
+                    <a href="#" class="nav__link">New Patients <svg class="chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+                    <div class="nav__sub"><a href="booking.html">Book a Consultation</a><a href="patient-form.html">Patient Form</a></div>
+                </li>
+                <li class="nav__item has-sub">
+                    <a href="#" class="nav__link">Treatments <svg class="chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+                    <div class="nav__sub"><a href="inset.html">Invisalign</a><a href="inset.html">Spark Aligners</a><a href="inset.html">Braces</a><a href="inset.html">Children Orthodontics</a></div>
+                </li>
+                <li class="nav__item"><a href="home.html#smiles" class="nav__link">Marvellous Smiles</a></li>
+                <li class="nav__item"><a href="costs.html" class="nav__link">Costs</a></li>
+                <li class="nav__item has-sub">
+                    <a href="#" class="nav__link">About Us <svg class="chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+                    <div class="nav__sub"><a href="meet-team.html">Meet the Team</a><a href="home.html#docs">Meet the Doctors</a></div>
+                </li>
+                <li class="nav__item has-sub">
+                    <a href="#" class="nav__link">Contact Us <svg class="chev" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+                    <div class="nav__sub"><a href="contact.html">Contact Us</a><a href="location.html">Our Locations</a></div>
+                </li>
+            </ul>
+        </nav>
+        <div class="header__actions">
+            <a href="booking.html" class="btn btn-grad header__cta">Book a Consultation
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+            <a href="tel:0291221900" class="btn btn-grad header__call">Call Us
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+            <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+        </div>
+    </div>
+</header>
+
+<!-- ===== LOCATION DETAIL + MAP ===== -->
+<section class="visit visit--plain section">
+    <div class="container-lg">
+        <div class="visit__wrap">
+            <div class="visit__info">
+                <div class="loc-info">
+                    <h2>Marvel Orthodontics <b>Gordon</b></h2>
+                    <p>Massa lacus porta nulla vitae sit scelerisque. Aliquam nisl volutpat massa urna arcu.</p>
+                    <ul>
+                        <li><img src="images/icons/icon-pin.svg" alt="">Ground Floor, 774 Pacific Hwy,<br>Gordon NSW 2072</li>
+                        <li><img src="images/icons/icon-phone.svg" alt=""><a href="tel:0291221900">(02) 9122 1900</a></li>
+                        <li><img src="images/icons/icon-time.svg" alt="">Mon - Fri &nbsp;&nbsp; 8:00 AM - 6:00 PM</li>
+                        <li><img src="images/icons/icon-open.svg" alt=""><a href="https://maps.google.com/?q=774+Pacific+Hwy+Gordon+NSW+2072" target="_blank" rel="noopener">Open in Google Maps</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="visit__map">
+                <iframe id="visitMap" src="https://www.google.com/maps?q=774+Pacific+Hwy+Gordon+NSW+2072&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <img class="visit__marker" src="images/map-marker.png" alt="Marvel Orthodontics">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== HOW TO GET HERE ===== -->
+<section class="gethere">
+    <div class="container">
+        <div class="gethere__head">
+            <h2 class="sec-head"><b>How To Get Here</b></h2>
+        </div>
+        <div class="gethere__grid">
+            <div class="gh">
+                <img src="images/icons/location-1.svg" alt="">
+                <h5>Car Parking</h5>
+                <ul>
+                    <li>Ample free council parking (2P) near the rear, access via Moree St</li>
+                    <li>Gordon Centre car park, access via Moree St</li>
+                    <li>Wade Lane car park near Gordon station</li>
+                    <li>Free street parking (1P-2P) on Moree St or St Johns Ave</li>
+                </ul>
+            </div>
+            <div class="gh">
+                <img src="images/icons/location-2.svg" alt="">
+                <h5>Train</h5>
+                <p>Gordon Station can be found on the T1 North Shore line and T9 Northern line. Our practice is just a short 4 mins stroll across from the station.</p>
+            </div>
+            <div class="gh">
+                <img src="images/icons/location-3.svg" alt="">
+                <h5>Bus</h5>
+                <p>All of the following services stop on Pacific Highway within a 2 mins walk from our practice. 195, 196, 197, 560, 562.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== BOOK A CONSULTATION (image left + form right) ===== -->
+<section class="contact-book">
+    <div class="container-lg">
+        <div class="contact-book__panel">
+            <div class="contact-book__media"><img src="images/bg-form.jpg" alt=""></div>
+            <div class="contact-book__form">
+                <h2>Book A Consultation</h2>
+                <p>Consequat arcu a cras sem ullamcorper. Non maecenas lorem tortor elit mauris.</p>
+                <form class="bform" action="#" method="post">
+                    <input type="text" name="first_name" placeholder="First Name" required>
+                    <input type="text" name="last_name" placeholder="Last Name" required>
+                    <input type="email" name="email" placeholder="E-Mail" required>
+                    <input type="text" name="phone" placeholder="Phone Number" required>
+                    <div class="bform__loc">
+                        <span class="bform__label">Preferred Location</span>
+                        <div class="bform__radios">
+                            <label class="bradio"><input type="radio" name="location" value="Gordon" checked><span>Gordon</span></label>
+                            <label class="bradio"><input type="radio" name="location" value="Hutsville"><span>Hutsville</span></label>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-grad">Book a Consultation</button>
+                    <p class="bform__note">For further information about how we use your data, please see our <a href="#">privacy policy</a>.</p>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer__grid">
+            <div class="footer__social">
+                <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+                <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 3h4a1 1 0 011 1v3h-3v2h3l-.5 3H15v7h-3v-7H9V9h3V6a3 3 0 013-3z"/></svg></a>
+                <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-3.2-.4-4.7a2.5 2.5 0 00-1.8-1.8C19.3 5 12 5 12 5s-7.3 0-8.8.5A2.5 2.5 0 001.4 7.3C1 8.8 1 12 1 12s0 3.2.4 4.7a2.5 2.5 0 001.8 1.8C4.7 19 12 19 12 19s7.3 0 8.8-.5a2.5 2.5 0 001.8-1.8C23 15.2 23 12 23 12zM9.8 15.3V8.7l6 3.3-6 3.3z"/></svg></a>
+            </div>
+            <a href="home.html" class="footer__logo"><img src="images/logo-tio.svg" alt="tio"></a>
+            <hr class="footer__divider">
+            <div class="footer__legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms &amp; Conditions</a>
+                <a href="#">Cookies Policy</a>
+            </div>
+            <div class="footer__copy">
+                <span>© Copyright 2024</span><span class="footer__brand"> &nbsp;|&nbsp; Marvel Orthodontics &nbsp;|&nbsp; </span><span>All Rights Reserved</span>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="js/vendor/jquery.min.js"></script>
+<script src="js/vendor/slick.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

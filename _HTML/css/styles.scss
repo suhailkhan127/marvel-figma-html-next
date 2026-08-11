@@ -1,0 +1,25 @@
+// ============================================================
+//  Marvel Orthodontics — main stylesheet entry
+//  Compile:  npx sass css/styles.scss css/styles.css --style=expanded
+//  Watch:    npx sass css/styles.scss css/styles.css --watch
+//  Partials live in css/blocks/
+// ============================================================
+
+@use 'blocks/base';
+
+// ---- Shared layout ----
+@use 'blocks/header';
+@use 'blocks/footer';
+
+// ---- Pages (page-wise partials, added as each page is built) ----
+@use 'blocks/home';
+@use 'blocks/inset';
+@use 'blocks/booking';
+@use 'blocks/contact';
+@use 'blocks/location';
+@use 'blocks/costs';
+// @use 'blocks/blog';
+@use 'blocks/blog-details';
+@use 'blocks/meet-team';
+@use 'blocks/forms';
+@use 'blocks/slick';

@@ -1,0 +1,21 @@
+@use 'variables' as *;
+
+/* ============ SLICK carousel overrides ============
+   Once a carousel grid is slick-initialized, drop its CSS grid so slick
+   controls the layout. Non-initialized grids (blog/team listings) stay grids. */
+.treat__grid.slick-initialized,
+.smiles__grid.slick-initialized,
+.team__grid.slick-initialized,
+.blog__grid.slick-initialized,
+.follow__grid.slick-initialized { display: block; }
+
+/* gaps between slides */
+.slick-list { margin: 0 -13px; }
+.slick-slide { margin: 0 13px; }
+
+/* slick adds .slick-slide directly onto each card and forces display:block;
+   restore flex for cards that bottom-align their body */
+.tcard.slick-slide, .tmcard.slick-slide { display: flex; }
+
+/* follow images sit directly in slides */
+.follow__grid .slick-slide img { margin: 0; }

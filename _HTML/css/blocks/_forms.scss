@@ -1,0 +1,52 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+/* ============ SHARED FORM (referral / patient) ============ */
+.rform { padding: 20px 0 40px; }
+.rform__group { margin-bottom: 54px; }
+.rform__legend { color: $c1; font-size: 26px; font-weight: 700; margin-bottom: 28px; }
+.rform__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.rform__full { grid-column: 1 / -1; }
+
+.rform input[type="text"], .rform input[type="email"], .rform input[type="tel"], .rform select, .rform textarea {
+    width: 100%;
+    padding: 18px 22px;
+    border: 1px solid #E1C6B9;
+    border-radius: 10px;
+    background: transparent;
+    font-family: $f1; font-size: 16px; color: $ct;
+    transition: border-color 0.2s;
+    &::placeholder { color: #7d7d7d; }
+    &:focus { outline: none; border-color: $c1; }
+}
+.rform select { -webkit-appearance: none; appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C2866D' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 18px center; background-size: 16px; padding-right: 46px; }
+.rform textarea { min-height: 60px; resize: vertical; }
+
+.rform__dob { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; }
+
+.rform__q { margin-bottom: 26px; }
+.rform__q > p { color: $ct; margin-bottom: 14px; line-height: 1.4; }
+.rform__radios { display: flex; gap: 28px; }
+.rform label.opt { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
+.rform input[type="radio"], .rform input[type="checkbox"] { accent-color: $c1; width: 17px; height: 17px; cursor: pointer; }
+.rform__checks { display: flex; flex-wrap: wrap; gap: 16px 28px; margin-bottom: 16px; }
+
+.rform__filenote { color: $ct; margin-bottom: 18px; }
+.rform__file {
+    background: linear-gradient(180deg, #FCF1EC 0%, #FBEDE7 100%);
+    border-radius: 16px;
+    padding: 70px 40px;
+    display: flex; align-items: center; justify-content: center; gap: 22px; flex-wrap: wrap;
+    color: $ct;
+}
+.rform__file input[type="file"] { display: none; }
+
+.rform__submit { margin-top: 20px; }
+.rform__note { font-size: 13px; color: #8A8A8A; margin-top: 18px; max-width: 420px; a { color: $ct; font-weight: 700; text-decoration: underline; } }
+
+@include sm {
+    .rform__grid { grid-template-columns: 1fr; }
+    .rform__legend { font-size: 22px; }
+    .rform__file { padding: 40px 24px; }
+    .rform__submit .btn { width: 100%; }
+}

@@ -1,0 +1,13 @@
+# dependencies
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# design reference (large source artboards + regenerable crops — kept in Figma / locally)
+_HTML/_Screenshots/_crops/
+_HTML/_Screenshots/*.jpg
+_HTML/_Screenshots/*.jpeg
+_HTML/_Screenshots/*.png

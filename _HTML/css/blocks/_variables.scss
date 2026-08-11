@@ -1,0 +1,37 @@
+//Fonts
+$f1:'Quicksand', sans-serif;
+$f2:'Quicksand', sans-serif;
+
+
+// COLORS
+$ct: #333333; // Base color
+$c1: #C2866D; //
+$c2: #F5AA89; //
+$c3: #F3F1F3; //
+$c4: #f9f9f9; //
+$c5: #A1E31C;
+$c6: #F06543;
+
+$cf: #fff; // White
+
+// Layout
+$container: 1304px;
+
+// btn Gradient
+.grad_1, .grad1{
+    background: linear-gradient(180deg, #F7BBA1 0%, $c2 100%);
+}
+.grad_2, .grad2{
+    background: linear-gradient(180deg, #FEF7F3 0%, #FFFBFA 100%);
+}
+// light grey
+.grad_3, .grad3{
+    background: linear-gradient(180deg, #FBFBFB 0%, #F5F5F5 100%);
+}
+// dark one
+.grad_4, .grad4{
+    background: linear-gradient(180deg, #FEF7F4 0%, #FEF2ED 100%);
+}
+.grad_5, .grad5{
+    background: linear-gradient(0deg, #FEF7F3 0%, #FFFBFA 100%);
+}

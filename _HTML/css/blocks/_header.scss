@@ -1,0 +1,156 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+/* ---------- Top utility bar ---------- */
+.topbar {
+    background: #FBEAE1;
+    font-size: 15px;
+    color: $ct;
+    a { display: inline-flex; align-items: center; gap: 8px; }
+    img { width: 15px; height: 15px; }
+    .container { display: flex; align-items: center; justify-content: space-between; min-height: 46px; }
+    &__right { display: flex; align-items: center; gap: 34px; }
+    &__right b { font-weight: 700; }
+    @include sm {
+        font-size: 14px;
+        &__phones { display: none; }
+        &__right { gap: 18px; }
+    }
+}
+
+/* ---------- Header / nav ---------- */
+.header {
+    background: $cf;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    .container { display: flex; align-items: center; justify-content: space-between; min-height: 96px; gap: 20px; }
+}
+.logo img { height: 62px; width: auto; }
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+    &__list { display: flex; align-items: center; gap: 30px; }
+    &__item { position: relative; }
+    &__link {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 16px;
+        font-weight: 500;
+        color: $ct;
+        padding: 12px 0;
+        white-space: nowrap;
+        transition: color 0.2s;
+        &:hover { color: $c1; }
+        .chev { width: 12px; height: 12px; flex: none; transition: transform 0.2s; }
+    }
+    /* dropdown */
+    &__sub {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        min-width: 220px;
+        background: $cf;
+        border-radius: 12px;
+        box-shadow: 0 18px 40px rgba(#000, 0.10);
+        padding: 10px 0;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(8px);
+        transition: all 0.22s ease;
+        a { display: block; padding: 11px 22px; font-size: 15px; color: $ct; &:hover { color: $c1; background: #FBEAE1; } }
+    }
+    &__item:hover .nav__sub { opacity: 1; visibility: visible; transform: translateY(0); }
+    &__item:hover .chev { transform: rotate(180deg); }
+}
+
+.header__actions { display: flex; align-items: center; gap: 18px; }
+.header__cta { display: inline-flex; white-space: nowrap; padding: 14px 28px; font-size: 14px; }
+.header__cta svg { flex: none; }
+.header__call { display: none; white-space: nowrap; } /* mobile CALL US pill */
+
+/* hamburger */
+.burger {
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    width: 34px;
+    padding: 6px 2px;
+    span { display: block; height: 2px; width: 100%; background: $c1; border-radius: 2px; transition: 0.3s; }
+}
+
+/* ---------- Desktop → mobile ---------- */
+@include md {
+    .nav__link { font-size: 15px; }
+    .nav { gap: 22px; &__list { gap: 20px; } }
+    .logo img { height: 54px; }
+}
+
+@include sm {
+    .header .container { gap: 12px; min-height: 78px; }
+    .logo img { height: 40px; }
+    .header__actions { gap: 12px; }
+    .burger { display: flex; width: 30px; }
+    .header__cta { display: none; }
+    .header__call { display: inline-flex; padding: 12px 18px; font-size: 14px; }
+
+    .nav {
+        position: fixed;
+        left: 0; right: 0;
+        top: 0;            /* JS sets this to the header's bottom on open, so the header stays visible */
+        bottom: 0;
+        width: 100%;
+        background: linear-gradient(180deg, #FFFFFF 0%, #FBEAE1 100%);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 16px 24px 40px;
+        gap: 0;
+        overflow-y: auto;
+        transform: translateX(100%);
+        transition: transform 0.3s ease;
+        z-index: 40;
+        &.open { transform: translateX(0); }
+        &__list { flex-direction: column; align-items: stretch; gap: 0; width: 100%; }
+        &__item { border-bottom: 1px solid rgba($c1, 0.15); }
+        &__link { justify-content: space-between; width: 100%; font-size: 22px; padding: 20px 0; .chev { width: 16px; height: 16px; } }
+
+        &__sub {
+            position: static;
+            opacity: 1;
+            visibility: visible;
+            transform: none;
+            box-shadow: none;
+            background: transparent;
+            border-radius: 0;
+            padding: 0 0 12px 16px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            a { font-size: 19px; padding: 12px 6px; }
+        }
+        &__item.open .nav__sub { max-height: 500px; }
+        &__item.open .chev { transform: rotate(180deg); }
+        &__item:hover .nav__sub { max-height: 0; } /* disable hover-open on mobile */
+        &__item.open:hover .nav__sub { max-height: 500px; }
+    }
+
+    .nav-close { display: none; }   /* header stays visible; the burger toggles the menu */
+}
+.nav-close { display: none; }
+
+/* backdrop */
+.nav-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(#000, 0.35);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s;
+    z-index: 30;   /* below header (50) so the header stays visible above the dimmed page */
+    &.open { opacity: 1; visibility: visible; }
+}
+body.nav-lock { overflow: hidden; }

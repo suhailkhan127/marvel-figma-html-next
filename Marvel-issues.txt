@@ -1,0 +1,41 @@
+prompt do
+===============
+
+Global prompt
+----------------
+header icons are bigger than design
+sare sections ke border-radius design se ziada he
+
+
+Page Wise prompt
+----------------
+home = reasons section design se match nahi, fonts bigger hai design se
+home = treat section me slider right se align he aor slick slider add karo
+home = PROBLEMS WE SOLVE is not same
+home = before_after me handle kam nahi kar raha he
+home = cost  is not same  
+
+
+
+
+
+
+npx sass scss/styles.scss styles.css --watch
+
+
+Figma ID
+===========
+Homepage = 1102-37
+Booking = 1102-833
+Inset = 1102-386
+Contact = 1426-130
+Location = 1441-675
+Costs = 1442-888
+Blog = 1442-64
+Blog Details = 1442-467
+Meet the Team = 1441-786
+Meet the Team - Popup = 1441-1722
+Dentist Referral = 1442-1267
+Patient Form = 1719-62
+Thank You = 1442-1798
+Design System = 1102-1060

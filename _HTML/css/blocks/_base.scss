@@ -1,0 +1,176 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+/* ---------- Reset ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; padding: 0; }
+
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+
+body {
+    font-family: $f1;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 150%;
+    color: $ct;
+    background: $cf;
+    overflow-x: hidden;
+}
+
+img, picture, svg, video { display: block; max-width: 100%; }
+
+a { color: inherit; text-decoration: none; }
+
+ul, ol { list-style: none; }
+
+button, input, textarea, select { font: inherit; color: inherit; }
+button { background: none; border: 0; cursor: pointer; }
+
+/* ---------- Typography (Design System) ---------- */
+h1, .h1 { font-family: $f1; font-size: 56px; font-weight: 400; line-height: 120%; letter-spacing: -1.12px; }
+h2, .h2 { font-family: $f1; font-size: 32px; font-weight: 400; line-height: 130%; letter-spacing: -0.64px; }
+h3, .h3 { font-family: $f1; font-size: 22px; font-weight: 700; line-height: 130%; }
+h4, .h4 { font-family: $f1; font-size: 24px; font-weight: 600; line-height: 130%; letter-spacing: -0.48px; }
+h5, .h5 { font-family: $f1; font-size: 20px; font-weight: 400; line-height: 130%; }
+h6, .h6 { font-family: $f1; font-size: 16px; font-weight: 700; line-height: 130%; letter-spacing: -0.32px; text-transform: uppercase; }
+p { font-family: $f1; font-size: 16px; font-weight: 500; line-height: 150%; }
+
+b, strong { font-weight: 700; }
+
+/* ---------- Layout ---------- */
+.container {
+    width: 100%;
+    max-width: $container;
+    margin-inline: auto;
+    padding-inline: 20px;
+}
+
+/* wider container — used by card/panel sections that match the design at 1568px */
+.container-lg {
+    width: 100%;
+    max-width: 1568px;
+    margin: auto;
+    padding-inline: 20px;
+}
+
+/* template utilities (used by imported section markup) */
+.flex { display: flex; }
+.cnt { width: 100%; max-width: $container; margin-inline: auto; padding-inline: 20px; }
+.cnt-lg { width: 100%; max-width: 1568px; margin-inline: auto; padding-inline: 20px; }
+.row { display: flex; flex-wrap: wrap; margin-inline: -15px; }
+[class^="col-"], [class*=" col-"] { padding-inline: 15px; }
+.col-6 { width: 50%; }
+@include sm { .col-6 { width: 100%; } }
+
+.section { padding: 120px 0; }
+@include sm { .section { padding: 60px 0; } }
+
+/* heading with two-tone (light + bold) */
+.sec-head { font-size: 32px; font-weight: 400; color: $c1; letter-spacing: -0.64px; }
+.sec-head b { color: $c1; font-weight: 700; }
+.eyebrow { font-size: 16px; font-weight: 700; letter-spacing: -0.32px; text-transform: uppercase; color: $c1; }
+.lead { color: $ct; max-width: 620px; }
+
+/* ---------- Buttons ---------- */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-family: $f1;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.2px;
+    border-radius: 56px;
+    padding: 17px 40px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    svg { flex: none; }
+}
+.btn-grad,
+.btn-two {
+    color: $cf;
+    background: linear-gradient(180deg, #F7BBA1 0%, $c2 100%);
+    &:hover { background: linear-gradient(0deg, #F7BBA1 0%, $c2 100%); }
+}
+.btn-outline {
+    color: $c1;
+    background: transparent;
+    border: 1px solid $c1;
+    border-radius: 40px;
+    padding: 16px 34px;
+    &:hover { color: $cf; background: $c1; }
+}
+.btn-outline-white {
+    color: $cf;
+    background: transparent;
+    border: 1px solid rgba($cf, 0.9);
+    border-radius: 40px;
+    padding: 16px 34px;
+    &:hover { color: $c1; background: $cf; }
+}
+
+/* circular prev/next arrows */
+.nav-arrows { display: inline-flex; gap: 14px; }
+.nav-arrow {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: 1px solid #E4D6CF;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: $c1;
+    transition: all 0.3s ease-in-out;
+    &:hover { background: $c1; color: $cf; border-color: $c1; }
+    svg { width: 18px; height: 18px; }
+}
+
+.h1,
+.h2,
+.h3,
+h1,
+h2,
+h3 {
+    font-family: $f2;
+    margin: 0;
+    strong,
+    b {
+        font-weight: 600;
+        display: block;
+    }
+}
+h3 {
+    line-height: 150%;
+    color: #C2866D;
+    margin-bottom: 20px;
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+h2{
+    color: $c1;
+    margin-bottom: 20px;
+}
+p{
+    margin-bottom: 25px;
+}
+
+.title_sec h2 strong,
+.sec-head strong, .sec-head b {
+    display: inline;
+}
+
+
+
+
+
+
+
+
+
+
+
