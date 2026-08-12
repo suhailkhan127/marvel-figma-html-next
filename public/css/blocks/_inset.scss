@@ -119,7 +119,7 @@
 .tmcard img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
 .tmcard::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(194,134,109,0) 18%, rgba(178,120,95,0.5) 55%, rgba(178,120,95,0.92) 100%); }
 .tmcard__body { padding: 30px; width: 100%; text-shadow: 0 1px 6px rgba(120,70,50,0.35); }
-.tmcard__body h3 { font-size: 26px; font-weight: 400; margin-bottom: 2px; }
+.tmcard__body h3 { font-size: 26px; font-weight: 400; margin-bottom: 2px; color: #fff; }
 .tmcard__body .role { font-size: 14px; opacity: 0.9; margin-bottom: 16px; }
 .tmcard__body a { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: $cf; }
 .tmcard__body a svg { width: 18px; height: 18px; }

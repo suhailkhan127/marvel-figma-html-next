@@ -87,6 +87,15 @@
     filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.20));
 }
 
+@media (max-width: 1440px) {
+    .visit__info {
+        padding: 70px 70px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+}
+
 @include sm {
     .visit__wrap { grid-template-columns: 1fr; }
     .visit__info { padding: 44px 26px; }

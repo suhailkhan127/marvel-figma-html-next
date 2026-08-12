@@ -137,7 +137,7 @@ export default function MapAndFooter() {
             <div className="footer__copy">
               <span>© Copyright {year}</span> 
               <span className="footer__brand"> &nbsp;|&nbsp; Marvel Orthodontics &nbsp;|&nbsp; </span>
-              <span>All Rights Reserved 12</span>
+              <span>All Rights Reserved</span>
             </div>
           </div>
         </div>

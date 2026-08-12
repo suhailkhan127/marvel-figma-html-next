@@ -12,25 +12,25 @@ export default function HomePage() {
     <>
       <section className="hero">
         <div className="container">
-          <h1 className="hero__title">Creating <b>Marvellous Smiles</b></h1>
+          <h1 className="hero__title"><strong>Creating Marvellous Smiles</strong> – Your Trusted Sydney Orthodontist</h1>
           <a href="/book-a-consultation" className="btn btn-grad">Book a Consultation</a>
         </div>
       </section>
 
-      <section className="reasons">
-        <div className="container-lg">
-          <div className="reasons__card">
+      <section className="reasons container-lg">
+        <div className="">
+          <div className="reasons__card container">
             <div className="reasons__intro">
               <h2 className="sec-head">Reasons to choose <b>Marvel Orthodontics</b></h2>
               <p>Discover why families and patients across Sydney trust Marvel Orthodontics for their orthodontic care. From expert treatments to personalised service, here are just some of the reasons to start your smile journey with us today.</p>
             </div>
             <div className="reasons__grid">
-              <div className="reason"><img src="/images/icons/why-icon-1.svg" alt="" /><h5>Evening <b>Appointments</b><span>at Marvel, Gordon</span></h5></div>
-              <div className="reason"><img src="/images/icons/why-icon-2.svg" alt="" /><h5>Female, <b>Mandarin-Speaking</b> Orthodontists</h5></div>
-              <div className="reason"><img src="/images/icons/why-icon-3.svg" alt="" /><h5>Interest-Free <b>Payment Plans</b></h5></div>
-              <div className="reason"><img src="/images/icons/why-icon-4.svg" alt="" /><h5>Personalised <b>Treatment Plans</b></h5></div>
-              <div className="reason"><img src="/images/icons/why-icon-5.svg" alt="" /><h5>2 Convenient <b>Locations in Sydney</b></h5></div>
-              <div className="reason"><img src="/images/icons/why-icon-6.svg" alt="" /><h5>Experienced and <b>Caring Team</b></h5></div>
+              <div className="reason"><img src="/images/icons/why-icon-1.svg" alt="" /><h5> <b>Evening Appointments</b>at Marvel, Gordon</h5></div>
+              <div className="reason"><img src="/images/icons/why-icon-2.svg" alt="" /><h5> <b>Female, Mandarin-Speaking</b> Orthodontists</h5></div>
+              <div className="reason"><img src="/images/icons/why-icon-3.svg" alt="" /><h5><b>Interest-Free</b> Payment Plans</h5></div>
+              <div className="reason"><img src="/images/icons/why-icon-4.svg" alt="" /><h5><b>Personalised </b>Treatment Plans</h5></div>
+              <div className="reason"><img src="/images/icons/why-icon-5.svg" alt="" /><h5><b>2 Convenient </b>Locations in Sydney</h5></div>
+              <div className="reason"><img src="/images/icons/why-icon-6.svg" alt="" /><h5><b>Experienced and </b>Caring Team</h5></div>
             </div>
           </div>
         </div>
@@ -59,8 +59,8 @@ export default function HomePage() {
       </section>
 
       <section className="section">
-        <div className="container-lg">
-          <section className="sbs_bg_img" style={{ backgroundImage: "url(/images/bg-sbs-1.jpg)" }}>
+        <div className="">
+          <section className="sbs_bg_img container-lg" style={{ backgroundImage: "url(/images/bg-sbs-1.jpg)" }}>
             <div className="flex cnt">
               <div className="txt-wrap">
                 <div className="txt">

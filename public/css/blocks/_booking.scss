@@ -31,15 +31,19 @@
 
 /* form */
 .bform { display: flex; flex-direction: column; gap: 18px; margin-top: 30px; }
-.bform input[type="text"], .bform input[type="email"], .bform input:not([type]) {
+.bform input:not([type="radio"]):not([type="checkbox"]):not([type="hidden"]) {
     width: 100%;
-    padding: 19px 24px;
-    border: 1px solid #E1C6B9;
-    border-radius: 12px;
     background: transparent;
-    font-size: 16px;
-    color: $ct;
     transition: border-color 0.2s;
+    color: #333;
+    border: 1px solid #C2866D;
+    background-color: unset;
+    border-radius: 4px;
+    padding: 16px;
+    height: 50px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
     &::placeholder { color: #7d7d7d; }
     &:focus { outline: none; border-color: $c1; }
 }

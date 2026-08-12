@@ -78,12 +78,9 @@ export default function RootLayout({
           href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap"
           rel="stylesheet"
         />
-        {/* Slick carousel CSS, then the design stylesheet (served untouched from /public) */}
+        {/* Slick carousel CSS, then the design stylesheet (compiled from public/css/*.scss) */}
         <link rel="stylesheet" href="/css/vendor/slick.css" />
-        <link rel="stylesheet" href="/styles.css?v=3" />
-        {/* Nav tweaks, then design-conformance fixes — layered after styles.css */}
-        <link rel="stylesheet" href="/nav.css?v=1" />
-        <link rel="stylesheet" href="/design-fixes.css?v=1" />
+        <link rel="stylesheet" href="/css/styles.css?v=3" />
 
         {/* jQuery + slick must exist before main.js runs — load them beforeInteractive, in order. */}
         <Script src="/js/vendor/jquery.min.js" strategy="beforeInteractive" />
@@ -93,7 +90,7 @@ export default function RootLayout({
           compare, budget calculator and slick carousels via class hooks.
           Loaded afterInteractive so it runs after hydration.
         */}
-        <Script src="/main.js?v=1" strategy="afterInteractive" />
+        <Script src="/js/main.js?v=1" strategy="afterInteractive" />
 
         <script
           type="application/ld+json"

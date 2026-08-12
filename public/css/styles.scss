@@ -1,8 +1,9 @@
 // ============================================================
 //  Marvel Orthodontics — main stylesheet entry
-//  Compile:  npx sass css/styles.scss css/styles.css --style=expanded
-//  Watch:    npx sass css/styles.scss css/styles.css --watch
-//  Partials live in css/blocks/
+//  Edit partials in public/css/blocks/*.scss, then:
+//    Compile once:  npm run css
+//    Auto-compile:  npm run css:watch   (then hard-refresh the browser)
+//  Output -> public/css/styles.css
 // ============================================================
 
 @use 'blocks/base';
@@ -14,7 +15,7 @@
 // ---- Pages (page-wise partials, added as each page is built) ----
 @use 'blocks/home';
 @use 'blocks/inset';
-@use 'blocks/booking';
+@use 'blocks/booking'; 
 @use 'blocks/contact';
 @use 'blocks/location';
 @use 'blocks/costs';
