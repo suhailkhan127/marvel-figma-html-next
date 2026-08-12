@@ -124,7 +124,7 @@ export default function MapAndFooter() {
               </a>
             </div>
             <a href="/" className="footer__logo">
-              <img src="/images/logo.svg" alt="Marvel Orthodontics" />
+              <img src="/images/logo-tio.svg" alt="Marvel Orthodontics" />
             </a>
             <hr className="footer__divider" />
             <div className="footer__legal">
@@ -135,9 +135,9 @@ export default function MapAndFooter() {
               ))}
             </div>
             <div className="footer__copy">
-              <span>© Copyright {year}</span>
+              <span>© Copyright {year}</span> 
               <span className="footer__brand"> &nbsp;|&nbsp; Marvel Orthodontics &nbsp;|&nbsp; </span>
-              <span>All Rights Reserved</span>
+              <span>All Rights Reserved 12</span>
             </div>
           </div>
         </div>

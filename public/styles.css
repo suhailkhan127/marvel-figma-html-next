@@ -1817,6 +1817,9 @@ body.nav-lock {
   color: #fff;
   text-transform: uppercase;
   pointer-events: none;
+  background: rgba(0, 0, 0, 0.42);
+  padding: 4px 10px;
+  border-radius: 20px;
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
 }
 
@@ -2503,12 +2506,13 @@ body.nav-lock {
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(180deg, rgba(194, 134, 109, 0) 35%, rgba(178, 120, 95, 0.92) 100%);
+  background: linear-gradient(180deg, rgba(194, 134, 109, 0) 18%, rgba(178, 120, 95, 0.5) 55%, rgba(178, 120, 95, 0.92) 100%);
 }
 
 .tmcard__body {
   padding: 30px;
   width: 100%;
+  text-shadow: 0 1px 6px rgba(120, 70, 50, 0.35);
 }
 
 .tmcard__body h3 {
@@ -3261,7 +3265,7 @@ body.nav-lock {
 .calc__opt b {
   font-size: 22px;
   font-weight: 400;
-  color: #C7C7C7;
+  color: #A0A0A0;
 }
 .calc__opt.active b {
   color: #C2866D;
