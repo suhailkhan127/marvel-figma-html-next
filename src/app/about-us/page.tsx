@@ -26,7 +26,7 @@ export default function AboutUsPage() {
 
 
 <section className="team-page">
-    <div className="container-lg">
+    <div className="container">
         <div className="team-page__grid">
             <div className="tpcard">
                 <img className="tpcard__img" src="/images/about-us/Meet-our-orthodontists-cta.jpg" alt="Meet Our Orthodontists" />

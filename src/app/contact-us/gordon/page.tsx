@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import ConsultationForm from "@/components/forms/ConsultationForm";
 
 export const metadata: Metadata = {
   title: "Your Gordon Orthodontist, North Sydney | Marvel Orthodontics",
@@ -12,7 +11,7 @@ export default function ContactUsGordonPage() {
   return (
     <>
       <section className="visit visit--plain section">
-    <div className="container-lg">
+    <div className="container">
         <div className="visit__wrap">
             <div className="visit__info">
                 <div className="loc-info">
@@ -67,18 +66,23 @@ export default function ContactUsGordonPage() {
 </section>
 
 
-<section className="contact-book">
-    <div className="container-lg">
-        <div className="contact-book__panel">
-            <div className="contact-book__media"><img src="/images/bg-form.jpg" alt="" /></div>
-            <div className="contact-book__form">
-                <h2>Book your first appointment today!</h2>
-                <p>Book a consultation with our Specialist Orthodontist in Gordon, North Sydney and achieve your best smile yet!</p>
-                <ConsultationForm pageName="contact-us/gordon" thanks="/thank-you" submitLabel="Book a Consultation" />
+<div className="container-lg section">
+    <section className="sbs_form" style={{ backgroundImage: "url(/images/bg-form.jpg)" }}>
+        <div className="flex cnt">
+            <div className="img">
+                <img data-src="/images/sbs-6.png" alt="" src="/images/sbs-6.png" />
+            </div>
+            <div className="txt-wrap">
+                <div className="txt">
+                    <h3>BOOK A CONSULTATION</h3>
+                    <h2>Meet our talented <b>specialists in person</b></h2>
+                    <p>Book an orthodontic consultation in Gordon or Hurstville today to see what our Specialist Orthodontists can do for your smile.</p>
+                    <a href="/book-a-consultation" className="btn btn-two">BOOK A CONSULTATION</a>
+                </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
+</div>
     </>
   );
 }

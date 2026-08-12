@@ -1664,60 +1664,6 @@ body.nav-lock {
   margin-left: 0px;
   margin-right: -80px;
 }
-.sbs_form {
-  /* Photo-card variant: real photo (not a cutout) shown as a rounded card, centered. */
-}
-.sbs_form--card .flex {
-  min-height: 600px;
-}
-.sbs_form--card .img {
-  align-self: center;
-  margin-left: 60px;
-}
-.sbs_form--card .img img {
-  display: block;
-  border-radius: 16px;
-  box-shadow: 0 22px 46px rgba(120, 80, 60, 0.2);
-}
-@media all and (max-width: 1550px) {
-  .sbs_form--card .img {
-    margin-left: 60px;
-  }
-}
-@media all and (max-width: 1400px) {
-  .sbs_form--card .img {
-    margin-left: 40px;
-  }
-}
-@media (max-width: 991px) {
-  .sbs_form--card .flex {
-    min-height: 520px;
-  }
-}
-@media (max-width: 767px) {
-  .sbs_form--card {
-    background-image: none !important;
-    padding-top: 0;
-  }
-  .sbs_form--card:after {
-    display: none;
-  }
-  .sbs_form--card .flex {
-    flex-direction: column;
-  }
-  .sbs_form--card .img {
-    display: block;
-    margin: 0;
-    padding: 25px 25px 0;
-    align-self: stretch;
-  }
-  .sbs_form--card .img img {
-    width: 100%;
-  }
-  .sbs_form--card .txt-wrap {
-    padding: 30px 25px 45px;
-  }
-}
 @media all and (max-width: 1550px) {
   .sbs_form .img {
     margin-left: 92px;
@@ -3568,7 +3514,7 @@ body.nav-lock {
 /* team grid page (reuses .team / .tmcard from _inset) — cards clickable.
    Scoped to .team.team-page so it doesn't collide with the About-Us hub CTA cards (.team-page + .tpcard). */
 .team.team-page {
-  padding: 20px 0 80px;
+  padding: 120px 0 40px;
 }
 
 .team.team-page .team__grid {

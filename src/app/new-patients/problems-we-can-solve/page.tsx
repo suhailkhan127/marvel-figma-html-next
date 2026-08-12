@@ -40,10 +40,10 @@ export default function NewPatientsProblemsWeCanSolvePage() {
 
 
 <div className="container-lg section">
-    <section className="sbs_form sbs_form--card" style={{ backgroundImage: "url(/images/bg-form.jpg)" }}>
+    <section className="sbs_form" style={{ backgroundImage: "url(/images/bg-form.jpg)" }}>
         <div className="flex cnt">
             <div className="img">
-                <img data-src="/images/new-patients-problems-we-can-solve/Do-any-of-these-look-familiar.jpg" alt="Do any of these look familiar?" src="/images/new-patients-problems-we-can-solve/Do-any-of-these-look-familiar.jpg" />
+                <img data-src="/images/sbs-6.png" alt="Do any of these look familiar?" src="/images/sbs-6.png" />
             </div>
             <div className="txt-wrap">
                 <div className="txt">

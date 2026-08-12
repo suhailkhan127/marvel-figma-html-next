@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import ConsultationForm from "@/components/forms/ConsultationForm";
 
 export const metadata: Metadata = {
   title: "Contact Us | Two Convenient Locations | Marvel Orthodontics",
@@ -50,18 +49,23 @@ export default function ContactUsPage() {
 </section>
 
 
-<section className="contact-book">
-    <div className="container-lg">
-        <div className="contact-book__panel">
-            <div className="contact-book__media"><img src="/images/contact-us/marvel-booking-tiny.jpg" alt="" /></div>
-            <div className="contact-book__form">
-                <h2>Contact our team today</h2>
-                <p>The Marvel team is always here to help. Please fill out the form below and we&apos;ll get back to you as soon as possible.</p>
-                <ConsultationForm pageName="contact-us" thanks="/thank-you" submitLabel="Book a Consultation" />
+<div className="container-lg section">
+    <section className="sbs_form" style={{ backgroundImage: "url(/images/bg-form.jpg)" }}>
+        <div className="flex cnt">
+            <div className="img">
+                <img data-src="/images/sbs-6.png" alt="" src="/images/sbs-6.png" />
+            </div>
+            <div className="txt-wrap">
+                <div className="txt">
+                    <h3>BOOK A CONSULTATION</h3>
+                    <h2>Meet our talented <b>specialists in person</b></h2>
+                    <p>Book an orthodontic consultation in Gordon or Hurstville today to see what our Specialist Orthodontists can do for your smile.</p>
+                    <a href="/book-a-consultation" className="btn btn-two">BOOK A CONSULTATION</a>
+                </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
+</div>
     </>
   );
 }
