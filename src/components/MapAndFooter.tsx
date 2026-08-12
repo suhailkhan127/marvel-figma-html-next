@@ -58,6 +58,18 @@ export default function MapAndFooter() {
                       <a href="tel:0291221900">(02) 9122 1900</a>
                     </li>
                     <li>
+                      <img src="/images/icons/icon-email.svg" alt="" />
+                      <a href="mailto:reception@marvelorthodontics.com.au">reception@marvelorthodontics.com.au</a>
+                    </li>
+                    <li>
+                      <img src="/images/icons/icon-time.svg" alt="" />
+                      <div className="visit__hours">
+                        <strong>Opening Times</strong>
+                        <span>Monday - Friday <b>08:00am – 6:00pm</b></span>
+                        <span>Saturday - Sunday <b>Closed</b></span>
+                      </div>
+                    </li>
+                    <li>
                       <img src="/images/icons/icon-open.svg" alt="" />
                       <a href="https://maps.google.com/?q=774+Pacific+Hwy+Gordon+NSW+2072" target="_blank" rel="noopener">
                         Open in Google Maps
@@ -77,6 +89,18 @@ export default function MapAndFooter() {
                     <li>
                       <img src="/images/icons/icon-phone.svg" alt="" />
                       <a href="tel:0295708804">(02) 9570 8804</a>
+                    </li>
+                    <li>
+                      <img src="/images/icons/icon-email.svg" alt="" />
+                      <a href="mailto:reception@marvelorthodontics.com.au">reception@marvelorthodontics.com.au</a>
+                    </li>
+                    <li>
+                      <img src="/images/icons/icon-time.svg" alt="" />
+                      <div className="visit__hours">
+                        <strong>Opening Times</strong>
+                        <span>Monday - Friday <b>08:00am – 5:00pm</b></span>
+                        <span>Saturday - Sunday <b>Closed</b></span>
+                      </div>
                     </li>
                     <li>
                       <img src="/images/icons/icon-open.svg" alt="" />

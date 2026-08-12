@@ -1,12 +1,13 @@
 @use 'variables' as *;
 @use 'mixins' as *;
 
-/* team grid page (reuses .team / .tmcard from _inset) — cards clickable */
-.team-page { padding: 20px 0 80px; }
-.team-page .team__grid { grid-template-columns: repeat(3, 1fr); gap: 26px; }
-.team-page .tmcard { cursor: pointer; }
-@include md { .team-page .team__grid { grid-template-columns: 1fr 1fr; } }
-@include sm { .team-page .team__grid { grid-template-columns: 1fr; } }
+/* team grid page (reuses .team / .tmcard from _inset) — cards clickable.
+   Scoped to .team.team-page so it doesn't collide with the About-Us hub CTA cards (.team-page + .tpcard). */
+.team.team-page { padding: 20px 0 80px; }
+.team.team-page .team__grid { grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.team.team-page .tmcard { cursor: pointer; }
+@include md { .team.team-page .team__grid { grid-template-columns: 1fr 1fr; } }
+@include sm { .team.team-page .team__grid { grid-template-columns: 1fr; } }
 
 /* ============ TEAM BIO MODAL ============ */
 .tmodal { position: fixed; inset: 0; z-index: 100; display: none; }

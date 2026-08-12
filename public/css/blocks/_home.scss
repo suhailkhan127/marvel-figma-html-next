@@ -453,6 +453,32 @@
         }
     }
 
+    /* Photo-card variant: real photo (not a cutout) shown as a rounded card, centered. */
+    &--card {
+        .flex { min-height: 600px; }
+        .img {
+            align-self: center;
+            margin-left: 60px;
+        }
+        .img img {
+            display: block;
+            border-radius: 16px;
+            box-shadow: 0 22px 46px rgba(120, 80, 60, 0.20);
+        }
+        @media all and (max-width: 1550px) { .img { margin-left: 60px; } }
+        @media all and (max-width: 1400px) { .img { margin-left: 40px; } }
+        @media (max-width: 991px) { .flex { min-height: 520px; } }
+        @media (max-width: 767px) {
+            background-image: none !important;
+            padding-top: 0;
+            &:after { display: none; }
+            .flex { flex-direction: column; }
+            .img { display: block; margin: 0; padding: 25px 25px 0; align-self: stretch; }
+            .img img { width: 100%; }
+            .txt-wrap { padding: 30px 25px 45px; }
+        }
+    }
+
     @media all and (max-width: 1550px) {
         .img {
             margin-left: 92px;

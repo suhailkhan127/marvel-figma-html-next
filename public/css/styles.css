@@ -468,11 +468,8 @@ p {
   color: #fff;
   transition: 0.2s;
 }
-.nav__sub a:hover {
-  background: rgba(0, 0, 0, 0.1);
-}
 .nav__sub a.active {
-  background: rgba(0, 0, 0, 0.15);
+  color: #333;
 }
 .nav__item:hover .nav__sub {
   opacity: 1;
@@ -861,6 +858,20 @@ body.nav-lock {
   width: 18px;
   height: 18px;
   margin-top: 2px;
+}
+.visit__detail .visit__hours strong {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.visit__detail .visit__hours span {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 10px;
+  margin-bottom: 2px;
+}
+.visit__detail .visit__hours span b {
+  font-weight: 600;
 }
 
 .visit__map {
@@ -1652,6 +1663,60 @@ body.nav-lock {
 .sbs_form.flip .img {
   margin-left: 0px;
   margin-right: -80px;
+}
+.sbs_form {
+  /* Photo-card variant: real photo (not a cutout) shown as a rounded card, centered. */
+}
+.sbs_form--card .flex {
+  min-height: 600px;
+}
+.sbs_form--card .img {
+  align-self: center;
+  margin-left: 60px;
+}
+.sbs_form--card .img img {
+  display: block;
+  border-radius: 16px;
+  box-shadow: 0 22px 46px rgba(120, 80, 60, 0.2);
+}
+@media all and (max-width: 1550px) {
+  .sbs_form--card .img {
+    margin-left: 60px;
+  }
+}
+@media all and (max-width: 1400px) {
+  .sbs_form--card .img {
+    margin-left: 40px;
+  }
+}
+@media (max-width: 991px) {
+  .sbs_form--card .flex {
+    min-height: 520px;
+  }
+}
+@media (max-width: 767px) {
+  .sbs_form--card {
+    background-image: none !important;
+    padding-top: 0;
+  }
+  .sbs_form--card:after {
+    display: none;
+  }
+  .sbs_form--card .flex {
+    flex-direction: column;
+  }
+  .sbs_form--card .img {
+    display: block;
+    margin: 0;
+    padding: 25px 25px 0;
+    align-self: stretch;
+  }
+  .sbs_form--card .img img {
+    width: 100%;
+  }
+  .sbs_form--card .txt-wrap {
+    padding: 30px 25px 45px;
+  }
 }
 @media all and (max-width: 1550px) {
   .sbs_form .img {
@@ -2602,6 +2667,73 @@ body.nav-lock {
     gap: 24px;
   }
 }
+/* ============ TEAM-PAGE (3 CTA nav cards — About Us hub) ============ */
+.team-page {
+  padding: 120px 0 50px;
+}
+
+.team-page__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 34px;
+}
+
+.tpcard {
+  display: flex;
+  flex-direction: column;
+}
+
+.tpcard__img {
+  width: 100%;
+  aspect-ratio: 4/4.6;
+  object-fit: cover;
+  border-radius: 16px;
+  display: block;
+  margin-bottom: 26px;
+}
+
+.tpcard__body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.tpcard__body h3 {
+  color: #C2866D;
+  font-size: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.tpcard__body p {
+  color: #333333;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.tpcard__body .btn {
+  margin-top: 6px;
+}
+
+@media (max-width: 1024px) {
+  .team-page {
+    padding: 80px 0 30px;
+  }
+  .team-page__grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+}
+@media (max-width: 768px) {
+  .team-page {
+    padding: 60px 0 20px;
+  }
+  .team-page__grid {
+    grid-template-columns: 1fr;
+  }
+}
 /* ============ BLOG (2-card) ============ */
 .blog {
   padding: 80px 0;
@@ -3433,27 +3565,28 @@ body.nav-lock {
     padding: 50px 0;
   }
 }
-/* team grid page (reuses .team / .tmcard from _inset) — cards clickable */
-.team-page {
+/* team grid page (reuses .team / .tmcard from _inset) — cards clickable.
+   Scoped to .team.team-page so it doesn't collide with the About-Us hub CTA cards (.team-page + .tpcard). */
+.team.team-page {
   padding: 20px 0 80px;
 }
 
-.team-page .team__grid {
+.team.team-page .team__grid {
   grid-template-columns: repeat(3, 1fr);
   gap: 26px;
 }
 
-.team-page .tmcard {
+.team.team-page .tmcard {
   cursor: pointer;
 }
 
 @media (max-width: 1024px) {
-  .team-page .team__grid {
+  .team.team-page .team__grid {
     grid-template-columns: 1fr 1fr;
   }
 }
 @media (max-width: 768px) {
-  .team-page .team__grid {
+  .team.team-page .team__grid {
     grid-template-columns: 1fr;
   }
 }

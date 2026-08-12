@@ -42,25 +42,6 @@ export default function AboutUsBlogPage() {
 </section>
 
 
-<div className="container-lg section">
-    <section className="sbs_form" style={{ backgroundImage: "url(/images/bg-form.jpg)" }}>
-        <div className="flex cnt">
-            <div className="img">
-                <img data-src="/images/sbs-6.png" alt="" src="/images/sbs-6.png" />
-            </div>
-            <div className="txt-wrap">
-                <div className="txt">
-                    <h3>BOOK A CONSULTATION</h3>
-                    <h2>Ready to start <b>your smile journey?</b></h2>
-                    <p>You don't have to with Invisalign! Here at Marvel Orthodontics, we are pleased to offer you a clear alternative to braces. Our specialists have helped many happy clients straighten their teeth.</p>
-                    <a href="/book-a-consultation" className="btn btn-two">BOOK A CONSULTATION</a>
-                </div>
-            </div>
-        </div>
-    </section>
-</div>
-
-
 <section className="follow section">
     <div className="container">
         <div className="follow__head">

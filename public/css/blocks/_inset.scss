@@ -128,6 +128,18 @@
 @include sm { .team { padding: 50px 0; } }
 @include xs { .team__grid { grid-template-columns: 1fr; } .team__foot { flex-direction: column; gap: 24px; } }
 
+/* ============ TEAM-PAGE (3 CTA nav cards — About Us hub) ============ */
+.team-page { padding: 120px 0 50px; }
+.team-page__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px; }
+.tpcard { display: flex; flex-direction: column; }
+.tpcard__img { width: 100%; aspect-ratio: 4 / 4.6; object-fit: cover; border-radius: 16px; display: block; margin-bottom: 26px; }
+.tpcard__body { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+.tpcard__body h3 { color: $c1; font-size: 20px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; }
+.tpcard__body p { color: $ct; font-size: 15px; line-height: 1.65; }
+.tpcard__body .btn { margin-top: 6px; }
+@include md { .team-page { padding: 80px 0 30px; } .team-page__grid { grid-template-columns: 1fr 1fr; gap: 30px; } }
+@include sm { .team-page { padding: 60px 0 20px; } .team-page__grid { grid-template-columns: 1fr; } }
+
 /* ============ BLOG (2-card) ============ */
 .blog { padding: 80px 0; }
 .blog__card {
