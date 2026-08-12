@@ -80,7 +80,7 @@ export default function RootLayout({
         />
         {/* Slick carousel CSS, then the design stylesheet (compiled from public/css/*.scss) */}
         <link rel="stylesheet" href="/css/vendor/slick.css" />
-        <link rel="stylesheet" href="/css/styles.css?v=3" />
+        <link rel="stylesheet" href="/css/styles.css?v=4" />
 
         {/* jQuery + slick must exist before main.js runs — load them beforeInteractive, in order. */}
         <Script src="/js/vendor/jquery.min.js" strategy="beforeInteractive" />

@@ -416,7 +416,7 @@ p {
 .nav__list {
   display: flex;
   align-items: center;
-  gap: 30px;
+  gap: 20px;
 }
 .nav__item {
   position: relative;
@@ -441,6 +441,9 @@ p {
   flex: none;
   transition: transform 0.2s;
 }
+.nav__item.active > .nav__link {
+  color: #C2866D;
+}
 .nav {
   /* dropdown */
 }
@@ -449,9 +452,9 @@ p {
   top: 100%;
   left: 0;
   min-width: 220px;
-  background: #fff;
+  background: linear-gradient(180deg, #F5AA89 0%, #E89A78 100%);
   border-radius: 12px;
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
   padding: 10px 0;
   opacity: 0;
   visibility: hidden;
@@ -462,11 +465,14 @@ p {
   display: block;
   padding: 11px 22px;
   font-size: 15px;
-  color: #333333;
+  color: #fff;
+  transition: 0.2s;
 }
 .nav__sub a:hover {
-  color: #C2866D;
-  background: #FBEAE1;
+  background: rgba(0, 0, 0, 0.1);
+}
+.nav__sub a.active {
+  background: rgba(0, 0, 0, 0.15);
 }
 .nav__item:hover .nav__sub {
   opacity: 1;
@@ -665,6 +671,11 @@ p {
   .nav__sub a {
     font-size: 19px;
     padding: 12px 6px;
+    color: #333333;
+  }
+  .nav__sub a:hover, .nav__sub a.active {
+    background: transparent;
+    color: #C2866D;
   }
   .nav__item.open .nav__sub {
     max-height: 500px;
@@ -915,9 +926,7 @@ body.nav-lock {
   grid-area: logo;
 }
 
-.footer__logo img {
-  height: 46px;
-}
+.footer__logo img { /* height: 46px; */ }
 
 .footer__social {
   grid-area: social;
@@ -937,8 +946,8 @@ body.nav-lock {
   color: #F5AA89;
 }
 .footer__social a svg {
-  width: 22px;
-  height: 22px;
+  width: 28px;
+  height: 28px;
 }
 
 .footer__divider {
@@ -1080,7 +1089,6 @@ body.nav-lock {
   z-index: 3;
   padding: 100px 0;
   border-radius: 12px;
-  margin-bottom: 120px;
 }
 
 .reasons__card {
@@ -1147,9 +1155,10 @@ body.nav-lock {
 }
 @media (max-width: 768px) {
   .reasons {
-    padding: 80px 0 40px;
+    padding: 80px 0 20px;
     border-radius: 0px;
-    margin-bottom: 70px;
+    margin-bottom: 0px;
+    margin-top: 0px;
   }
   .reasons__card {
     padding: 34px 24px;
@@ -1167,9 +1176,7 @@ body.nav-lock {
   }
 }
 /* ============ TREATMENTS ============ */
-.treat {
-  background: #FEF3EF;
-}
+.treat { /* background: #FEF3EF; */ }
 
 .treat__head {
   margin-bottom: 46px;

@@ -34,7 +34,6 @@
     z-index: 3;
     padding: 100px 0;
     border-radius: 12px;
-    margin-bottom: 120px;
 }
 .reasons__card {
     position: relative;
@@ -56,14 +55,14 @@
     .reasons__card { grid-template-columns: 1fr; padding: 50px; gap: 40px; }
 }
 @include sm {
-    .reasons { padding: 80px 0 40px; border-radius: 0px; margin-bottom: 70px; }
+    .reasons { padding: 80px 0 20px; border-radius: 0px; margin-bottom: 0px; margin-top: 0px; }
     .reasons__card { padding: 34px 24px; margin-top: -60px; border-radius: 20px; }
     .reasons__grid { grid-template-columns: 1fr 1fr; gap: 34px 20px; }
 }
 @include xs { .reasons__grid { grid-template-columns: 1fr 1fr; } }
 
 /* ============ TREATMENTS ============ */
-.treat { background: #FEF3EF; }
+.treat { /* background: #FEF3EF; */ }
 .treat__head { margin-bottom: 46px; }
 .treat__head h2 { margin-bottom: 16px; }
 .treat__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
